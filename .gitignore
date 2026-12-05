@@ -1,0 +1,6 @@
+data/
+_targets/
+renv/library/
+reports/_site/
+reports/.quarto/
+.Rhistory
