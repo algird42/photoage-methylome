@@ -1,0 +1,11 @@
+"layer","contrast","n_tested","n_fdr","n_dmp","n_hypo","n_hyper","pct_hypo","donor_cor"
+"epidermis","age_in_protected",426990,22647,17248,3087,14161,17.9,0.086
+"epidermis","sun_in_young",426990,31123,26220,20828,5392,79.4,0.086
+"epidermis","sun_in_old",426990,97690,69063,58252,10811,84.3,0.086
+"epidermis","interaction",426990,24,24,23,1,95.8,0.086
+"epidermis","oldexp_vs_youngprot",426990,92305,74561,50618,23943,67.9,0.086
+"dermis","age_in_protected",426990,6719,2688,774,1914,28.8,0.03
+"dermis","sun_in_young",426990,16651,13591,7832,5759,57.6,0.03
+"dermis","sun_in_old",426990,8462,7349,3642,3707,49.6,0.03
+"dermis","interaction",426990,0,0,0,0,NA,0.03
+"dermis","oldexp_vs_youngprot",426990,29988,18659,11273,7386,60.4,0.03

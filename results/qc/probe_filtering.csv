@@ -1,0 +1,7 @@
+"step","removed","remaining"
+"start",0,485512
+"non-CpG (ch/rs) probes",3091,482421
+"chrX/chrY",11551,470870
+"cross-reactive (Chen 2013)",28298,442572
+"SNP at CpG/SBE (MAF > 0.01)",14686,427886
+"any NA",896,426990

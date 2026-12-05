@@ -51,3 +51,52 @@ write_pheno <- function(pheno, path) {
   utils::write.csv(pheno, path, row.names = FALSE)
   path
 }
+
+# Resolve donors from genotypes ---------------------------------------------
+#
+# Probes with a common SNP (MAF > 0.1) at the CpG or single-base-extension site
+# behave like genotype calls (beta ~0 / 0.5 / 1). Samples from the same donor
+# correlate ~0.92-1.0 on these probes, unrelated samples ~0.4-0.6, so donors are
+# called by clustering, then checked against age + sex from GEO.
+genotype_probes <- function(beta, maf = 0.1) {
+  e <- new.env()
+  utils::data("SNPs.147CommonSingle", package = "IlluminaHumanMethylation450kanno.ilmn12.hg19", envir = e)
+  s <- as.data.frame(e$SNPs.147CommonSingle)
+  keep <- which((!is.na(s$CpG_maf) & s$CpG_maf > maf) | (!is.na(s$SBE_maf) & s$SBE_maf > maf))
+  x <- beta[intersect(rownames(s)[keep], rownames(beta)), , drop = FALSE]
+  g <- ifelse(x < 0.25, 0, ifelse(x > 0.75, 1, ifelse(x > 0.35 & x < 0.65, 0.5, NA)))
+  trimodal <- rowMeans(is.na(g)) < 0.1 & apply(g, 1, function(z) sum(table(z) >= 3) >= 2)
+  g[trimodal, , drop = FALSE]
+}
+
+resolve_donors <- function(b, pheno, min_cor = 0.8, out_dir = "results/qc") {
+  beta <- b$beta
+  pheno <- pheno[match(colnames(beta), pheno$sentrix), ]
+  g <- genotype_probes(beta)
+  r <- stats::cor(g, use = "pairwise.complete.obs")
+  cl <- stats::cutree(stats::hclust(stats::as.dist(1 - r), method = "average"), h = 1 - min_cor)
+
+  # a genotype cluster is accepted if it carries one age/sex key and <= 4 samples
+  ok <- tapply(pheno$donor_key, cl, function(k) length(unique(k)) == 1 & length(k) <= 4)
+  ord <- order(match(pheno$donor_key, unique(pheno$donor_key)))
+  ids <- sprintf("D%02d", match(cl, unique(cl[ord])))
+  pheno$donor <- ifelse(ok[as.character(cl)], ids, NA)
+  pheno$donor_source <- ifelse(is.na(pheno$donor), NA, "genotype")
+
+  diag(r) <- NA
+  same <- outer(cl, cl, "==")
+  stats_df <- data.frame(
+    n_probes = nrow(g), n_donors = length(unique(stats::na.omit(pheno$donor))),
+    min_within = min(r[same], na.rm = TRUE), max_between = max(r[!same], na.rm = TRUE)
+  )
+  dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+  utils::write.csv(stats_df, file.path(out_dir, "donor_genotype_check.csv"), row.names = FALSE)
+  lab <- paste(pheno$donor, substr(pheno$tissue, 1, 3), substr(pheno$exposure, 1, 4))
+  dimnames(r) <- list(lab, lab)
+  diag(r) <- 1
+  grDevices::png(file.path(out_dir, "donor_genotype_correlation.png"), width = 2000, height = 2000, res = 150)
+  stats::heatmap(r, symm = TRUE, scale = "none", margins = c(9, 9), cexRow = 0.55, cexCol = 0.55,
+                 col = grDevices::hcl.colors(50, "Blues 3", rev = TRUE))
+  grDevices::dev.off()
+  pheno[order(match(pheno$gsm, sort(pheno$gsm))), ]
+}
