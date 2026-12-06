@@ -1,0 +1,960 @@
+"feature","layer","contrast","direction","collection","term_id","term","FDR"
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0034703","cation channel complex",0.00313260427745521
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0003008","system process",0.00408769060468694
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0043266","regulation of potassium ion transport",0.00594319641240471
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0006366","transcription by RNA polymerase II",0.00723497353963867
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0005326","neurotransmitter transmembrane transporter activity",0.00780567670217444
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0008306","associative learning",0.0121089735316303
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0008076","voltage-gated potassium channel complex",0.0124176191729358
+"DMP","epidermis","age_in_protected","hyper","GO","GO:1901379","regulation of potassium ion transmembrane transport",0.0138304071013691
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0050954","sensory perception of mechanical stimulus",0.0142622170874023
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0005262","calcium channel activity",0.0150494311321899
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0035249","synaptic transmission, glutamatergic",0.0152352541026395
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0010646","regulation of cell communication",0.0159034450730119
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0007631","feeding behavior",0.0160409805582483
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0034705","potassium channel complex",0.0162823331153387
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0048786","presynaptic active zone",0.0174729641114394
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0071875","adrenergic receptor signaling pathway",0.0175533345507774
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0001508","action potential",0.0176101016525924
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0050795","regulation of behavior",0.0181334883657333
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0014069","postsynaptic density",0.0184671297501763
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0099634","postsynaptic specialization membrane",0.0215456603630656
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0099094","ligand-gated monoatomic cation channel activity",0.0224676053367506
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0061564","axon development",0.0228291235686993
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0032279","asymmetric synapse",0.0263782510178359
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0005230","extracellular ligand-gated monoatomic ion channel activity",0.0282517721328492
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0002791","regulation of peptide secretion",0.0282517721328492
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0043679","axon terminus",0.0309195506873463
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0051049","regulation of transport",0.0318572914052333
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0099504","synaptic vesicle cycle",0.0321330051482485
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0045055","regulated exocytosis",0.0327131666542907
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0008227","G protein-coupled amine receptor activity",0.0343587928011618
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0090087","regulation of peptide transport",0.0353464402623124
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0090276","regulation of peptide hormone secretion",0.0353464402623124
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0006811","monoatomic ion transport",0.0359136032913873
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0098685","Schaffer collateral - CA1 synapse",0.0359136032913873
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0010817","regulation of hormone levels",0.0360133337893779
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0023051","regulation of signaling",0.0364594871277587
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0050877","nervous system process",0.039093973619186
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0048167","regulation of synaptic plasticity",0.039093973619186
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0045944","positive regulation of transcription by RNA polymerase II",0.0449626249201137
+"DMP","epidermis","age_in_protected","hyper","GO","GO:0050806","positive regulation of synaptic transmission",0.0478921666645419
+"DMP","epidermis","age_in_protected","hyper","KEGG","hsa05033","Nicotine addiction",0.0349976839362283
+"DMP","epidermis","age_in_protected","hyper","KEGG","hsa04727","GABAergic synapse",0.0349976839362283
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0030098","lymphocyte differentiation",0.0158954655081626
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0002521","leukocyte differentiation",0.0277389520178364
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0009605","response to external stimulus",0.0321082503828181
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0005261","monoatomic cation channel activity",0.0329894565946267
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0043491","phosphatidylinositol 3-kinase/protein kinase B signal transduction",0.0330590307257127
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0098588","bounding membrane of organelle",0.0348266864479923
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0005216","monoatomic ion channel activity",0.0365959749808307
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0039531","regulation of cytoplasmic pattern recognition receptor signaling pathway",0.0412820792753982
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0031589","cell-substrate adhesion",0.0420101368860163
+"DMP","epidermis","sun_in_young","hypo","GO","GO:1903131","mononuclear cell differentiation",0.0435714818902572
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0005085","guanyl-nucleotide exchange factor activity",0.0435714818902572
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0047555","3',5'-cyclic-GMP phosphodiesterase activity",0.0443584432729581
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0051897","positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction",0.0454479181669941
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0007160","cell-matrix adhesion",0.0457674083606068
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0005262","calcium channel activity",0.0457674083606068
+"DMP","epidermis","sun_in_young","hypo","GO","GO:0097367","carbohydrate derivative binding",0.0482302032009304
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0009593","detection of chemical stimulus",2.8586423675998e-06
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0007606","sensory perception of chemical stimulus",3.66855740107954e-06
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0007608","sensory perception of smell",5.73221295955035e-06
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0050911","detection of chemical stimulus involved in sensory perception of smell",9.92277100597616e-06
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0004984","olfactory receptor activity",1.2263676371772e-05
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0050906","detection of stimulus involved in sensory perception",1.44709659233449e-05
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0050907","detection of chemical stimulus involved in sensory perception",2.05584191788819e-05
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0035249","synaptic transmission, glutamatergic",7.134295038738e-05
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0150034","distal axon",0.000371951125482255
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0005975","carbohydrate metabolic process",0.000878773660396551
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0005604","basement membrane",0.00158713414983288
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0051966","regulation of synaptic transmission, glutamatergic",0.00159529624363248
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0036094","small molecule binding",0.00171442275281955
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0048813","dendrite morphogenesis",0.00178261365060017
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0140139","solid phase of basement membrane",0.0040765869316578
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0050770","regulation of axonogenesis",0.00586891346868201
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0043167","ion binding",0.00654707049268063
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0032421","stereocilium bundle",0.00721448002652514
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0140144","non-collagenous component of basement membrane",0.00850531806467607
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0032420","stereocilium",0.0112856910860884
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0140392","extracellular protein-containing complex",0.0140370737855302
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0005996","monosaccharide metabolic process",0.0160813394482621
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0030199","collagen fibril organization",0.0161080365446021
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0019226","transmission of nerve impulse",0.0165717035967376
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0019318","hexose metabolic process",0.0184345163534282
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0046847","filopodium assembly",0.0202359451743832
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0005614","interstitial matrix",0.0210504028173441
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0005912","adherens junction",0.0225739846664941
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0001501","skeletal system development",0.0244278281561472
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0048871","multicellular organismal-level homeostasis",0.026234954733624
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0140151","solid phase of interstitial matrix",0.0265346044144666
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0015800","acidic amino acid transport",0.0278089671037437
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0042060","wound healing",0.0286960475186426
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0048839","inner ear development",0.0286982219905393
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0051968","positive regulation of synaptic transmission, glutamatergic",0.0287258020449685
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0006109","regulation of carbohydrate metabolic process",0.0295015409170339
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0050886","endocrine process",0.0296267087990849
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0033691","sialic acid binding",0.0297704109058946
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0060560","developmental growth involved in morphogenesis",0.0303075096714585
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0060078","regulation of postsynaptic membrane potential",0.0325280218562288
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0051489","regulation of filopodium assembly",0.0332884756278813
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0120036","plasma membrane bounded cell projection organization",0.0342808547783054
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0008217","regulation of blood pressure",0.0344120996956824
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0048471","perinuclear region of cytoplasm",0.0344120996956824
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0097708","intracellular vesicle",0.0344120996956824
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0006814","sodium ion transport",0.0388401484877599
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0098637","protein complex involved in cell-matrix adhesion",0.0391472833562922
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0044331","cell-cell adhesion mediated by cadherin",0.0394997581051387
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0043168","anion binding",0.0394997581051387
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0031410","cytoplasmic vesicle",0.0404697400765621
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0030427","site of polarized growth",0.0444162901753852
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0005272","sodium channel activity",0.0454945160454013
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0019228","neuronal action potential",0.0462973720946935
+"DMP","epidermis","sun_in_old","hypo","GO","GO:0016358","dendrite development",0.0477114904846494
+"DMP","epidermis","sun_in_old","hypo","KEGG","hsa04740","Olfactory transduction",4.36442374380629e-06
+"DMP","epidermis","sun_in_old","hypo","KEGG","hsa04081","Hormone signaling",0.00525723971684479
+"DMP","epidermis","sun_in_old","hypo","KEGG","hsa04920","Adipocytokine signaling pathway",0.00551392967246409
+"DMP","epidermis","sun_in_old","hypo","KEGG","hsa04082","Neuroactive ligand signaling",0.0161989889098988
+"DMP","epidermis","sun_in_old","hypo","KEGG","hsa04713","Circadian entrainment",0.0222837760521881
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0032501","multicellular organismal process",1.31350012017076e-07
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0007399","nervous system development",4.35412277769336e-07
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0048468","cell development",2.74331583048881e-05
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0009887","animal organ morphogenesis",3.61204502433836e-05
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0098797","plasma membrane protein complex",0.000199178301611798
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0022008","neurogenesis",0.000199178301611798
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0003700","DNA-binding transcription factor activity",0.000199178301611798
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0000987","cis-regulatory region sequence-specific DNA binding",0.000199178301611798
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0000978","RNA polymerase II cis-regulatory region sequence-specific DNA binding",0.0002403824110823
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0060429","epithelium development",0.000246227315624767
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0000981","DNA-binding transcription factor activity, RNA polymerase II-specific",0.000248303030394331
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0045177","apical part of cell",0.000291700782231372
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0000977","RNA polymerase II transcription regulatory region sequence-specific DNA binding",0.000309522069880217
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0048598","embryonic morphogenesis",0.0043376101224683
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0098609","cell-cell adhesion",0.0043376101224683
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0003002","regionalization",0.0043376101224683
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0035295","tube development",0.00488974679479361
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0016324","apical plasma membrane",0.00501673647835111
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0050839","cell adhesion molecule binding",0.00667144701929259
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0048699","generation of neurons",0.00735185551697703
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0007166","cell surface receptor signaling pathway",0.00867794171031346
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0048646","anatomical structure formation involved in morphogenesis",0.00894735719408381
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0007389","pattern specification process",0.0125278469620876
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0030509","BMP signaling pathway",0.0139659264819357
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0140110","transcription regulator activity",0.0156345266178629
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0000976","transcription cis-regulatory region binding",0.0194074983650877
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0009790","embryo development",0.0197634911063202
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0001067","transcription regulatory region nucleic acid binding",0.0201808824291522
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0009719","response to endogenous stimulus",0.0202654596376277
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0030182","neuron differentiation",0.0210947084088851
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0071772","response to BMP",0.0222775494272622
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0071773","cellular response to BMP stimulus",0.0222775494272622
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0072359","circulatory system development",0.0235013367319759
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0031012","extracellular matrix",0.024465792492777
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0001501","skeletal system development",0.024758216494701
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0030312","external encapsulating structure",0.0299075904487109
+"DMP","epidermis","sun_in_old","hyper","GO","GO:1990837","sequence-specific double-stranded DNA binding",0.0348740140231982
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0007167","enzyme-linked receptor protein signaling pathway",0.0367154138924968
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0048565","digestive tract development",0.037206888149154
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0001216","DNA-binding transcription activator activity",0.0372794791457238
+"DMP","epidermis","sun_in_old","hyper","GO","GO:0055123","digestive system development",0.0384139425773219
+"DMP","epidermis","sun_in_old","hyper","KEGG","hsa04519","Cadherin signaling",5.98610258250694e-05
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0022834","ligand-gated channel activity",0.000371164447046612
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0015276","ligand-gated monoatomic ion channel activity",0.000503392705192961
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0033691","sialic acid binding",0.00118437340151906
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009925","basal plasma membrane",0.00331110306674617
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0098588","bounding membrane of organelle",0.0054768367153962
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009135","purine nucleoside diphosphate metabolic process",0.00643675618903455
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009179","purine ribonucleoside diphosphate metabolic process",0.00643675618903455
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0016323","basolateral plasma membrane",0.00722809315344942
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0098794","postsynapse",0.0082658287572983
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0050806","positive regulation of synaptic transmission",0.0084202786398354
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0007044","cell-substrate junction assembly",0.0084202786398354
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0099094","ligand-gated monoatomic cation channel activity",0.00845832630778017
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0051968","positive regulation of synaptic transmission, glutamatergic",0.0106162550699921
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:1903035","negative regulation of response to wounding",0.010945474260014
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0099173","postsynapse organization",0.0110630593092349
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0045178","basal part of cell",0.0117462307160237
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0051896","regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction",0.0133131207835388
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009137","purine nucleoside diphosphate catabolic process",0.0139482430344673
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009181","purine ribonucleoside diphosphate catabolic process",0.0139482430344673
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0120283","protein serine/threonine kinase binding",0.0147393109235506
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0008037","cell recognition",0.0159604675966343
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0034702","monoatomic ion channel complex",0.0173600185974511
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0042554","superoxide anion generation",0.0173752646577609
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0150115","cell-substrate junction organization",0.0173752646577609
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0030659","cytoplasmic vesicle membrane",0.0178377385866995
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0043491","phosphatidylinositol 3-kinase/protein kinase B signal transduction",0.0190000443181479
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0010743","regulation of macrophage derived foam cell differentiation",0.0190942579711592
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0046032","ADP catabolic process",0.0213192112683387
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0010744","positive regulation of macrophage derived foam cell differentiation",0.0219315390601254
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0051897","positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction",0.0225329661392287
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0015079","potassium ion transmembrane transporter activity",0.0244997731431057
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0072526","pyridine-containing compound catabolic process",0.0249365469570778
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009134","nucleoside diphosphate catabolic process",0.0249365469570778
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0019364","pyridine nucleotide catabolic process",0.0251731906175822
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0031346","positive regulation of cell projection organization",0.0265155275075389
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0045453","bone resorption",0.0274247806353244
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0046031","ADP metabolic process",0.0274565723598162
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0032103","positive regulation of response to external stimulus",0.0289929521571751
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0008360","regulation of cell shape",0.0297894966294129
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0012506","vesicle membrane",0.0301737067733232
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009617","response to bacterium",0.0304314084604175
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0006897","endocytosis",0.0304314084604175
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009191","ribonucleoside diphosphate catabolic process",0.0309947343832161
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0006090","pyruvate metabolic process",0.0320390390067107
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0046847","filopodium assembly",0.0325449297546273
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0048041","focal adhesion assembly",0.0336422234177383
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0051489","regulation of filopodium assembly",0.0336768828498446
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0031982","vesicle",0.0337859796803322
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0006096","glycolytic process",0.0375424804624983
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0009611","response to wounding",0.0384425456243329
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0008038","neuron recognition",0.0385046880079607
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0050770","regulation of axonogenesis",0.0385046880079607
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0046849","bone remodeling",0.0398227054122759
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0097305","response to alcohol",0.0416828739593213
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:1903034","regulation of response to wounding",0.0417293660846357
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0001894","tissue homeostasis",0.0417735654164915
+"DMP","epidermis","oldexp_vs_youngprot","hypo","GO","GO:0060249","anatomical structure homeostasis",0.0417735654164915
+"DMP","epidermis","oldexp_vs_youngprot","hypo","KEGG","hsa04082","Neuroactive ligand signaling",0.00224904753709158
+"DMP","epidermis","oldexp_vs_youngprot","hypo","KEGG","hsa04371","Apelin signaling pathway",0.0204443348789383
+"DMP","epidermis","oldexp_vs_youngprot","hypo","KEGG","hsa04713","Circadian entrainment",0.0270242104803697
+"DMP","epidermis","oldexp_vs_youngprot","hypo","KEGG","hsa05032","Morphine addiction",0.0299162387568739
+"DMP","epidermis","oldexp_vs_youngprot","hypo","KEGG","hsa04152","AMPK signaling pathway",0.0329053194184469
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0060078","regulation of postsynaptic membrane potential",5.79839941960687e-07
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099572","postsynaptic specialization",8.71384068203329e-06
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099634","postsynaptic specialization membrane",9.59406231171434e-06
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0046903","secretion",1.32068056233543e-05
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0015276","ligand-gated monoatomic ion channel activity",2.40404573064795e-05
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009986","cell surface",2.44939124039549e-05
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0022834","ligand-gated channel activity",2.60083682290563e-05
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0042734","presynaptic membrane",3.23512620801103e-05
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0032279","asymmetric synapse",7.55028969869668e-05
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0030594","neurotransmitter receptor activity",0.000128635724020991
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0005267","potassium channel activity",0.000136216815326715
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0032940","secretion by cell",0.000186162014854463
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0140352","export from cell",0.000187351781480453
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099565","chemical synaptic transmission, postsynaptic",0.000196385867628319
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0015079","potassium ion transmembrane transporter activity",0.000209312456424818
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0006836","neurotransmitter transport",0.000364022735897439
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0060079","excitatory postsynaptic potential",0.00047514127052178
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0014069","postsynaptic density",0.00058402856326991
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0005249","voltage-gated potassium channel activity",0.000691155265053724
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008528","G protein-coupled peptide receptor activity",0.000925382767540802
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008324","monoatomic cation transmembrane transporter activity",0.000955667581142836
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0000785","chromatin",0.000956079682548414
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0045055","regulated exocytosis",0.00103920172842851
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007200","phospholipase C-activating G protein-coupled receptor signaling pathway",0.00108610301608468
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0044060","regulation of endocrine process",0.00113474671776677
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098858","actin-based cell projection",0.0011743782755229
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098839","postsynaptic density membrane",0.00127987740569349
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0006812","monoatomic cation transport",0.00131958756102627
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008328","ionotropic glutamate receptor complex",0.00145743678941264
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050839","cell adhesion molecule binding",0.00181012163095246
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0065008","regulation of biological quality",0.00189197859689757
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0031644","regulation of nervous system process",0.00189197859689757
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007154","cell communication",0.00190543491617067
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099094","ligand-gated monoatomic cation channel activity",0.00196609177529351
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0031253","cell projection membrane",0.00227352527884965
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0031256","leading edge membrane",0.00238114494246453
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0045165","cell fate commitment",0.00255609982398231
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051239","regulation of multicellular organismal process",0.00282581789314845
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051049","regulation of transport",0.00282581789314845
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007269","neurotransmitter secretion",0.00284025421989606
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099643","signal release from synapse",0.00284025421989606
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098815","modulation of excitatory postsynaptic potential",0.00295594592934775
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007215","glutamate receptor signaling pathway",0.00322700204946077
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072080","nephron tubule development",0.00322700204946077
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0043269","regulation of monoatomic ion transport",0.00330652496985108
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072009","nephron epithelium development",0.00403235176364578
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0001708","cell fate specification",0.00410488344495524
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0061326","renal tubule development",0.00424144305596338
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0023052","signaling",0.00427657736196159
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098878","neurotransmitter receptor complex",0.00429604392999578
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0071495","cellular response to endogenous stimulus",0.00442805900977847
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048566","embryonic digestive tract development",0.00442805900977847
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0006821","chloride transport",0.00484680175642243
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0015108","chloride transmembrane transporter activity",0.00519895876115265
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0043197","dendritic spine",0.0052517322944631
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048167","regulation of synaptic plasticity",0.0052517322944631
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008509","monoatomic anion transmembrane transporter activity",0.0052517322944631
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0055123","digestive system development",0.0053265491224785
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051048","negative regulation of secretion",0.00552142205054245
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:2000026","regulation of multicellular organismal development",0.00570033902779831
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0045664","regulation of neuron differentiation",0.00594680604567796
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0017156","calcium-ion regulated exocytosis",0.00599837920899158
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048565","digestive tract development",0.0062536057397278
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0044309","neuron spine",0.00629594274762041
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0015629","actin cytoskeleton",0.00629594274762041
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0010646","regulation of cell communication",0.00630055013147976
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0061333","renal tubule morphogenesis",0.00739177525123725
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035255","ionotropic glutamate receptor binding",0.00739683205899327
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008217","regulation of blood pressure",0.00753927492859867
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008066","glutamate receptor activity",0.00753927492859867
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0019226","transmission of nerve impulse",0.00758476244195485
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0022824","transmitter-gated monoatomic ion channel activity",0.00758476244195485
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0022835","transmitter-gated channel activity",0.00758476244195485
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007611","learning or memory",0.00813113543919021
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0023051","regulation of signaling",0.00843981522085874
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0046928","regulation of neurotransmitter secretion",0.00851373250941869
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0005230","extracellular ligand-gated monoatomic ion channel activity",0.00851373250941869
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009582","detection of abiotic stimulus",0.00858321970021743
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098802","plasma membrane signaling receptor complex",0.00880120356702123
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035282","segmentation",0.00884970297394883
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035930","corticosteroid hormone secretion",0.00911980435443706
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1904315","transmitter-gated monoatomic ion channel activity involved in regulation of postsynaptic membrane potential",0.00950244602587605
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0071542","dopaminergic neuron differentiation",0.0100575586646977
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048704","embryonic skeletal system morphogenesis",0.0104555777411646
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0043583","ear development",0.0108342708440877
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050890","cognition",0.0109102737249703
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0034762","regulation of transmembrane transport",0.0109102737249703
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0014074","response to purine-containing compound",0.0109648008418349
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1902476","chloride transmembrane transport",0.0110142571978364
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1901700","response to oxygen-containing compound",0.0118720968037803
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035254","glutamate receptor binding",0.0118720968037803
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0060993","kidney morphogenesis",0.0123594153441981
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009581","detection of external stimulus",0.012477953395021
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007612","learning",0.012874274753237
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0000902","cell morphogenesis",0.0129058676443828
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051969","regulation of transmission of nerve impulse",0.0135979898079418
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0008188","neuropeptide receptor activity",0.0138191259342845
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0043266","regulation of potassium ion transport",0.0138191259342845
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0046683","response to organophosphorus",0.0139259568475308
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0006820","monoatomic anion transport",0.0142056908786631
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0031252","cell leading edge",0.0143095516198656
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0055001","muscle cell development",0.0143095516198656
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0090102","cochlea development",0.0146247745492435
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0061448","connective tissue development",0.0152493329236382
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0046887","positive regulation of hormone secretion",0.0152493329236382
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048870","cell motility",0.0152773886560529
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0046888","negative regulation of hormone secretion",0.0161344135481653
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0055085","transmembrane transport",0.0162702374945784
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050878","regulation of body fluid levels",0.0169028949111195
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099003","vesicle-mediated transport in synapse",0.0169028949111195
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035933","glucocorticoid secretion",0.0174807902507122
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048667","cell morphogenesis involved in neuron differentiation",0.0174807902507122
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072028","nephron morphogenesis",0.0174807902507122
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072088","nephron epithelium morphogenesis",0.0174807902507122
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0004970","glutamate-gated receptor activity",0.0177743816704794
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035249","synaptic transmission, glutamatergic",0.0179770540724709
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1901890","positive regulation of cell junction assembly",0.0182384897842699
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035239","tube morphogenesis",0.0185239558372955
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098739","import across plasma membrane",0.0190252900438435
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048592","eye morphogenesis",0.0190252900438435
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051588","regulation of neurotransmitter transport",0.0190712570428209
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072078","nephron tubule morphogenesis",0.0194494916892734
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0001656","metanephros development",0.0194494916892734
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1903305","regulation of regulated secretory pathway",0.0196716357721424
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:2000846","regulation of corticosteroid hormone secretion",0.0197134547091501
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035235","ionotropic glutamate receptor signaling pathway",0.0201266040862253
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007193","adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway",0.020819230596832
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1901888","regulation of cell junction assembly",0.020834090839387
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0030672","synaptic vesicle membrane",0.0213453315389324
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099501","exocytic vesicle membrane",0.0213453315389324
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009612","response to mechanical stimulus",0.0215167866989725
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098656","monoatomic anion transmembrane transport",0.0219141022721524
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048812","neuron projection morphogenesis",0.0219759421315081
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0002792","negative regulation of peptide secretion",0.0219759421315081
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035418","protein localization to synapse",0.0222332054158518
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1903531","negative regulation of secretion by cell",0.0222332054158518
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099504","synaptic vesicle cycle",0.0222387435510267
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:2000849","regulation of glucocorticoid secretion",0.0223255978951133
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0035929","steroid hormone secretion",0.0232664309955721
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050803","regulation of synapse structure or activity",0.0234711951325131
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1990351","transporter complex",0.0237674324321372
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0016010","dystrophin-associated glycoprotein complex",0.0248082124532312
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048149","behavioral response to ethanol",0.0252482241167045
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009954","proximal/distal pattern formation",0.0268962191155782
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0042693","muscle cell fate commitment",0.0269847796858794
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048729","tissue morphogenesis",0.0270346539959531
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1902495","transmembrane transporter complex",0.0277541222117874
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0016477","cell migration",0.0283281427096351
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0015698","inorganic anion transport",0.0283631709823571
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0043204","perikaryon",0.028519528700854
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0098659","inorganic cation import across plasma membrane",0.028519528700854
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099587","inorganic ion import across plasma membrane",0.028519528700854
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0003073","regulation of systemic arterial blood pressure",0.0296902294930781
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0032526","response to retinoic acid",0.0296902294930781
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0071320","cellular response to cAMP",0.0296902294930781
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0045229","external encapsulating structure organization",0.0312338891709237
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0038023","signaling receptor activity",0.0313598109452329
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0060089","molecular transducer activity",0.0313598109452329
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048786","presynaptic active zone",0.0313598109452329
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0097485","neuron projection guidance",0.0317314421510816
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0022603","regulation of anatomical structure morphogenesis",0.0318938147722643
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0010469","regulation of signaling receptor activity",0.0321138992990072
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009725","response to hormone",0.0322012971803462
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050806","positive regulation of synaptic transmission",0.0323023999945135
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050770","regulation of axonogenesis",0.0324027585991085
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050951","sensory perception of temperature stimulus",0.0327365989640861
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0030534","adult behavior",0.0327365989640861
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048806","genitalia development",0.032917604157236
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0048839","inner ear development",0.0329238850261428
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072073","kidney epithelium development",0.0330756872584315
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0017158","regulation of calcium ion-dependent exocytosis",0.0333590571458359
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0061035","regulation of cartilage development",0.0340755954193418
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0009880","embryonic pattern specification",0.0347848449227622
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0042692","muscle cell differentiation",0.0347848449227622
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007189","adenylate cyclase-activating G protein-coupled receptor signaling pathway",0.0348629590419305
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0045893","positive regulation of DNA-templated transcription",0.0357914441944935
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0030198","extracellular matrix organization",0.035823904479404
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:2000463","positive regulation of excitatory postsynaptic potential",0.0363617563091785
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0007411","axon guidance",0.0370320401877062
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0001508","action potential",0.0371884486120585
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0003407","neural retina development",0.0383699553337074
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0060021","roof of mouth development",0.0383699553337074
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050807","regulation of synapse organization",0.0388221497774932
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0034765","regulation of monoatomic ion transmembrane transport",0.0391727701391972
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1901698","response to nitrogen compound",0.0403942586728775
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0003151","outflow tract morphogenesis",0.0407556087398125
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1902680","positive regulation of RNA biosynthetic process",0.0416567554256978
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0043279","response to alkaloid",0.041700506075385
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0042471","ear morphogenesis",0.0421254819298212
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051963","regulation of synapse assembly",0.0422519982863814
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0001822","kidney development",0.0422519982863814
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0030073","insulin secretion",0.0428097200469279
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0140353","lipid export from cell",0.0435344057893144
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072001","renal system development",0.0442341270394203
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051216","cartilage development",0.0442341270394203
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099505","regulation of presynaptic membrane potential",0.0442950787009639
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0050805","negative regulation of synaptic transmission",0.0443708606040715
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0071695","anatomical structure maturation",0.0449131600277271
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072006","nephron development",0.0459437433007792
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0001763","morphogenesis of a branching structure",0.0459806127466438
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0022857","transmembrane transporter activity",0.04638198845974
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0099601","regulation of neurotransmitter receptor activity",0.0470069202419051
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0090066","regulation of anatomical structure size",0.0470108122294368
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0072210","metanephric nephron development",0.0485784817464302
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1901379","regulation of potassium ion transmembrane transport",0.0489757771664177
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0051591","response to cAMP",0.0489757771664177
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0003015","heart process",0.0489757771664177
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:1990806","ligand-gated ion channel signaling pathway",0.0491679275886248
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0002448","mast cell mediated immunity",0.0491679275886248
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0003018","vascular process in circulatory system",0.0491679275886248
+"DMP","epidermis","oldexp_vs_youngprot","hyper","GO","GO:0060076","excitatory synapse",0.0495373875179382
+"DMP","epidermis","oldexp_vs_youngprot","hyper","KEGG","hsa04024","cAMP signaling pathway",0.00214589519538826
+"DMP","epidermis","oldexp_vs_youngprot","hyper","KEGG","hsa05032","Morphine addiction",0.00867730182974753
+"DMP","epidermis","oldexp_vs_youngprot","hyper","KEGG","hsa05030","Cocaine addiction",0.0110688946473466
+"DMP","epidermis","oldexp_vs_youngprot","hyper","KEGG","hsa05033","Nicotine addiction",0.0126828285796007
+"DMP","epidermis","oldexp_vs_youngprot","hyper","KEGG","hsa04727","GABAergic synapse",0.0167052786700696
+"DMP","epidermis","oldexp_vs_youngprot","hyper","KEGG","hsa04514","Cell adhesion molecule (CAM) interaction",0.0396033727118487
+"DMP","dermis","age_in_protected","hyper","GO","GO:0005694","chromosome",0.036028693644788
+"DMP","dermis","sun_in_young","hypo","GO","GO:0071944","cell periphery",3.49559192120478e-05
+"DMP","dermis","sun_in_young","hypo","GO","GO:0005911","cell-cell junction",3.49559192120478e-05
+"DMP","dermis","sun_in_young","hypo","GO","GO:0005886","plasma membrane",3.52279850947582e-05
+"DMP","dermis","sun_in_young","hypo","GO","GO:0009653","anatomical structure morphogenesis",0.0030250187255484
+"DMP","dermis","sun_in_young","hypo","GO","GO:0070161","anchoring junction",0.00402663930125789
+"DMP","dermis","sun_in_young","hypo","GO","GO:0030054","cell junction",0.0107075807054276
+"DMP","dermis","sun_in_young","hypo","GO","GO:0035295","tube development",0.0222061170002122
+"DMP","dermis","sun_in_young","hypo","GO","GO:0001944","vasculature development",0.0293171076442129
+"DMP","dermis","sun_in_young","hypo","GO","GO:0048514","blood vessel morphogenesis",0.0398565277924122
+"DMP","dermis","sun_in_young","hypo","GO","GO:0140139","solid phase of basement membrane",0.0439644841720399
+"DMP","dermis","sun_in_young","hypo","KEGG","hsa04518","Integrin signaling",0.00663958293431577
+"DMP","dermis","sun_in_young","hypo","KEGG","hsa04070","Phosphatidylinositol signaling system",0.0336239956522789
+"DMP","dermis","sun_in_young","hypo","KEGG","hsa04510","Focal adhesion",0.0414475725946203
+"DMP","dermis","sun_in_young","hyper","GO","GO:0071944","cell periphery",6.92347302920642e-09
+"DMP","dermis","sun_in_young","hyper","GO","GO:0005886","plasma membrane",2.41885045652653e-08
+"DMP","dermis","sun_in_young","hyper","GO","GO:0009897","external side of plasma membrane",1.28059642177206e-05
+"DMP","dermis","sun_in_young","hyper","GO","GO:0009986","cell surface",3.77840735325867e-05
+"DMP","dermis","sun_in_young","hyper","GO","GO:0048870","cell motility",0.00123476044027789
+"DMP","dermis","sun_in_young","hyper","GO","GO:0050900","leukocyte migration",0.00559545472389698
+"DMP","dermis","sun_in_young","hyper","GO","GO:0016477","cell migration",0.0097844162856318
+"DMP","dermis","sun_in_young","hyper","GO","GO:0030312","external encapsulating structure",0.0173706355884627
+"DMP","dermis","sun_in_young","hyper","GO","GO:0009653","anatomical structure morphogenesis",0.0173706355884627
+"DMP","dermis","sun_in_young","hyper","GO","GO:0007423","sensory organ development",0.0180286570172879
+"DMP","dermis","sun_in_young","hyper","GO","GO:0038023","signaling receptor activity",0.0180286570172879
+"DMP","dermis","sun_in_young","hyper","GO","GO:0060089","molecular transducer activity",0.0180286570172879
+"DMP","dermis","sun_in_young","hyper","GO","GO:0031012","extracellular matrix",0.0181997282273027
+"DMP","dermis","sun_in_young","hyper","GO","GO:0040011","locomotion",0.0248777988291291
+"DMP","dermis","sun_in_young","hyper","GO","GO:0007155","cell adhesion",0.0248777988291291
+"DMP","dermis","sun_in_young","hyper","GO","GO:0160108","animal gross anatomical part developmental process",0.0248777988291291
+"DMP","dermis","sun_in_young","hyper","GO","GO:0009888","tissue development",0.0276892172037944
+"DMP","dermis","sun_in_young","hyper","GO","GO:0048856","anatomical structure development",0.0284615914170801
+"DMP","dermis","sun_in_young","hyper","GO","GO:0009887","animal organ morphogenesis",0.0294077620114253
+"DMP","dermis","sun_in_young","hyper","GO","GO:0007166","cell surface receptor signaling pathway",0.0294077620114253
+"DMP","dermis","sun_in_young","hyper","GO","GO:0060326","cell chemotaxis",0.0301015714890464
+"DMP","dermis","sun_in_young","hyper","GO","GO:0030595","leukocyte chemotaxis",0.0312443539219556
+"DMP","dermis","sun_in_young","hyper","GO","GO:0006935","chemotaxis",0.0376199006427412
+"DMP","dermis","sun_in_young","hyper","GO","GO:0042330","taxis",0.0376199006427412
+"DMP","dermis","sun_in_young","hyper","GO","GO:0048731","system development",0.038120539507521
+"DMP","dermis","sun_in_young","hyper","GO","GO:0002376","immune system process",0.038120539507521
+"DMP","dermis","sun_in_young","hyper","GO","GO:0007186","G protein-coupled receptor signaling pathway",0.0395394764760078
+"DMP","dermis","sun_in_young","hyper","GO","GO:0007275","multicellular organism development",0.0401433791961681
+"DMP","dermis","sun_in_young","hyper","GO","GO:0019957","C-C chemokine binding",0.0478157578954244
+"DMP","dermis","sun_in_young","hyper","GO","GO:0032502","developmental process",0.0488110287868272
+"DMP","dermis","sun_in_young","hyper","GO","GO:0030001","metal ion transport",0.0497600659625743
+"DMP","dermis","sun_in_old","hyper","GO","GO:0071944","cell periphery",0.000146186443759497
+"DMP","dermis","sun_in_old","hyper","GO","GO:0007165","signal transduction",0.000238945714472862
+"DMP","dermis","sun_in_old","hyper","GO","GO:0005886","plasma membrane",0.000238945714472862
+"DMP","dermis","sun_in_old","hyper","GO","GO:0007154","cell communication",0.0212422532783871
+"DMP","dermis","sun_in_old","hyper","GO","GO:0023052","signaling",0.0212422532783871
+"DMP","dermis","sun_in_old","hyper","GO","GO:0032501","multicellular organismal process",0.0249523731080106
+"DMR","epidermis","age_in_protected","all","GO","GO:0007186","G protein-coupled receptor signaling pathway",0.0147113697357519
+"DMR","epidermis","age_in_protected","all","GO","GO:0010469","regulation of signaling receptor activity",0.0169918846033861
+"DMR","epidermis","age_in_protected","all","GO","GO:0038023","signaling receptor activity",0.0202108617747651
+"DMR","epidermis","age_in_protected","all","GO","GO:0060089","molecular transducer activity",0.0202108617747651
+"DMR","epidermis","age_in_protected","all","GO","GO:0001708","cell fate specification",0.0205318093322418
+"DMR","epidermis","age_in_protected","all","GO","GO:1903532","positive regulation of secretion by cell",0.0205318093322418
+"DMR","epidermis","age_in_protected","all","GO","GO:0022824","transmitter-gated monoatomic ion channel activity",0.0231833706944347
+"DMR","epidermis","age_in_protected","all","GO","GO:0022835","transmitter-gated channel activity",0.0231833706944347
+"DMR","epidermis","age_in_protected","all","GO","GO:0032355","response to estradiol",0.0262719847931772
+"DMR","epidermis","age_in_protected","all","GO","GO:0140352","export from cell",0.029110120794836
+"DMR","epidermis","age_in_protected","all","GO","GO:0032098","regulation of appetite",0.0293482100770004
+"DMR","epidermis","age_in_protected","all","GO","GO:0005230","extracellular ligand-gated monoatomic ion channel activity",0.0335423300371245
+"DMR","epidermis","age_in_protected","all","GO","GO:0050433","regulation of catecholamine secretion",0.0335423300371245
+"DMR","epidermis","age_in_protected","all","GO","GO:0008066","glutamate receptor activity",0.0341439608662219
+"DMR","epidermis","age_in_protected","all","GO","GO:0048880","sensory system development",0.0371856089985915
+"DMR","epidermis","age_in_protected","all","GO","GO:0098992","neuronal dense core vesicle",0.0384485240100369
+"DMR","epidermis","age_in_protected","all","GO","GO:0005251","delayed rectifier potassium channel activity",0.0386851131071972
+"DMR","epidermis","age_in_protected","all","GO","GO:0021675","nerve development",0.0387244526957362
+"DMR","epidermis","age_in_protected","all","GO","GO:0098878","neurotransmitter receptor complex",0.0389085920565432
+"DMR","epidermis","age_in_protected","all","GO","GO:1904315","transmitter-gated monoatomic ion channel activity involved in regulation of postsynaptic membrane potential",0.0389085920565432
+"DMR","epidermis","age_in_protected","all","GO","GO:0010460","positive regulation of heart rate",0.0397124928308711
+"DMR","epidermis","age_in_protected","all","GO","GO:0051047","positive regulation of secretion",0.0416723854182014
+"DMR","epidermis","age_in_protected","all","GO","GO:0004935","adrenergic receptor activity",0.0439500301351121
+"DMR","epidermis","age_in_protected","all","GO","GO:0050432","catecholamine secretion",0.0466439064986957
+"DMR","epidermis","sun_in_young","all","GO","GO:1903131","mononuclear cell differentiation",0.00680241217707441
+"DMR","epidermis","sun_in_young","all","GO","GO:0008544","epidermis development",0.010449891665894
+"DMR","epidermis","sun_in_young","all","GO","GO:0048468","cell development",0.0191350769466536
+"DMR","epidermis","sun_in_young","all","GO","GO:0050896","response to stimulus",0.0325570906441349
+"DMR","epidermis","sun_in_young","all","GO","GO:0010647","positive regulation of cell communication",0.0336248599567616
+"DMR","epidermis","sun_in_young","all","GO","GO:0002757","immune response-activating signaling pathway",0.0336248599567616
+"DMR","epidermis","sun_in_young","all","GO","GO:0023056","positive regulation of signaling",0.0338375831089585
+"DMR","epidermis","sun_in_young","all","GO","GO:0030097","hemopoiesis",0.0338375831089585
+"DMR","epidermis","sun_in_young","all","GO","GO:0006955","immune response",0.0458929696152329
+"DMR","epidermis","sun_in_young","all","GO","GO:0045597","positive regulation of cell differentiation",0.0477616298034207
+"DMR","epidermis","sun_in_young","all","GO","GO:0002764","immune response-regulating signaling pathway",0.0482370980362408
+"DMR","epidermis","sun_in_old","all","GO","GO:0007186","G protein-coupled receptor signaling pathway",9.83622484572749e-08
+"DMR","epidermis","sun_in_old","all","GO","GO:0004930","G protein-coupled receptor activity",1.80684072258614e-06
+"DMR","epidermis","sun_in_old","all","GO","GO:0065008","regulation of biological quality",2.42186320568105e-06
+"DMR","epidermis","sun_in_old","all","GO","GO:0050877","nervous system process",8.63290305137409e-06
+"DMR","epidermis","sun_in_old","all","GO","GO:0022843","voltage-gated monoatomic cation channel activity",1.66666633201471e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0048514","blood vessel morphogenesis",1.93267475944618e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0009605","response to external stimulus",2.32098811352464e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0022857","transmembrane transporter activity",2.4571587447723e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0030182","neuron differentiation",3.25272808856392e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0005244","voltage-gated monoatomic ion channel activity",4.38008826061321e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0001944","vasculature development",4.82938561841681e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0001568","blood vessel development",5.07027333572507e-05
+"DMR","epidermis","sun_in_old","all","GO","GO:0048699","generation of neurons",0.000118148763810682
+"DMR","epidermis","sun_in_old","all","GO","GO:0007200","phospholipase C-activating G protein-coupled receptor signaling pathway",0.000130479895940625
+"DMR","epidermis","sun_in_old","all","GO","GO:0001525","angiogenesis",0.000264817659983015
+"DMR","epidermis","sun_in_old","all","GO","GO:0022834","ligand-gated channel activity",0.000389259415037149
+"DMR","epidermis","sun_in_old","all","GO","GO:0045165","cell fate commitment",0.000505541669687864
+"DMR","epidermis","sun_in_old","all","GO","GO:0015276","ligand-gated monoatomic ion channel activity",0.000635753936727664
+"DMR","epidermis","sun_in_old","all","GO","GO:0016324","apical plasma membrane",0.00104614984221643
+"DMR","epidermis","sun_in_old","all","GO","GO:0007600","sensory perception",0.00105924927226076
+"DMR","epidermis","sun_in_old","all","GO","GO:0099094","ligand-gated monoatomic cation channel activity",0.00161235213946366
+"DMR","epidermis","sun_in_old","all","GO","GO:0043542","endothelial cell migration",0.00173976051455571
+"DMR","epidermis","sun_in_old","all","GO","GO:0051015","actin filament binding",0.00228043728089976
+"DMR","epidermis","sun_in_old","all","GO","GO:0006952","defense response",0.00228043728089976
+"DMR","epidermis","sun_in_old","all","GO","GO:0022603","regulation of anatomical structure morphogenesis",0.00258794649594585
+"DMR","epidermis","sun_in_old","all","GO","GO:0045177","apical part of cell",0.00275845362635998
+"DMR","epidermis","sun_in_old","all","GO","GO:0008015","blood circulation",0.00276020443605767
+"DMR","epidermis","sun_in_old","all","GO","GO:0030054","cell junction",0.00282231130536865
+"DMR","epidermis","sun_in_old","all","GO","GO:0015294","solute:monoatomic cation symporter activity",0.00286557902435278
+"DMR","epidermis","sun_in_old","all","GO","GO:0009897","external side of plasma membrane",0.0032902616143635
+"DMR","epidermis","sun_in_old","all","GO","GO:0099177","regulation of trans-synaptic signaling",0.0033610274938091
+"DMR","epidermis","sun_in_old","all","GO","GO:0050804","modulation of chemical synaptic transmission",0.0034293148138106
+"DMR","epidermis","sun_in_old","all","GO","GO:0050878","regulation of body fluid levels",0.00365092355155175
+"DMR","epidermis","sun_in_old","all","GO","GO:0098655","monoatomic cation transmembrane transport",0.00380917487573004
+"DMR","epidermis","sun_in_old","all","GO","GO:0000902","cell morphogenesis",0.00399709744688041
+"DMR","epidermis","sun_in_old","all","GO","GO:0048167","regulation of synaptic plasticity",0.00399709744688041
+"DMR","epidermis","sun_in_old","all","GO","GO:0015293","symporter activity",0.00400351769950484
+"DMR","epidermis","sun_in_old","all","GO","GO:0019226","transmission of nerve impulse",0.00426238708005726
+"DMR","epidermis","sun_in_old","all","GO","GO:0015291","secondary active transmembrane transporter activity",0.00447708163772993
+"DMR","epidermis","sun_in_old","all","GO","GO:0048729","tissue morphogenesis",0.00504269947718402
+"DMR","epidermis","sun_in_old","all","GO","GO:0042221","response to chemical",0.00514698600754312
+"DMR","epidermis","sun_in_old","all","GO","GO:0003013","circulatory system process",0.00527673365598397
+"DMR","epidermis","sun_in_old","all","GO","GO:0005249","voltage-gated potassium channel activity",0.00595248524339509
+"DMR","epidermis","sun_in_old","all","GO","GO:0008289","lipid binding",0.00595248524339509
+"DMR","epidermis","sun_in_old","all","GO","GO:1901700","response to oxygen-containing compound",0.00700686000656656
+"DMR","epidermis","sun_in_old","all","GO","GO:0099536","synaptic signaling",0.00700686000656656
+"DMR","epidermis","sun_in_old","all","GO","GO:0060560","developmental growth involved in morphogenesis",0.00742594742773872
+"DMR","epidermis","sun_in_old","all","GO","GO:0005501","retinoid binding",0.00773112549513364
+"DMR","epidermis","sun_in_old","all","GO","GO:0042742","defense response to bacterium",0.00880229518484883
+"DMR","epidermis","sun_in_old","all","GO","GO:0008528","G protein-coupled peptide receptor activity",0.0089319876807496
+"DMR","epidermis","sun_in_old","all","GO","GO:0099537","trans-synaptic signaling",0.00900049063138757
+"DMR","epidermis","sun_in_old","all","GO","GO:0071219","cellular response to molecule of bacterial origin",0.00900049063138757
+"DMR","epidermis","sun_in_old","all","GO","GO:0005267","potassium channel activity",0.00928655099777256
+"DMR","epidermis","sun_in_old","all","GO","GO:0050793","regulation of developmental process",0.0102032449682896
+"DMR","epidermis","sun_in_old","all","GO","GO:0031175","neuron projection development",0.0102168159244337
+"DMR","epidermis","sun_in_old","all","GO","GO:0015079","potassium ion transmembrane transporter activity",0.0106493980771286
+"DMR","epidermis","sun_in_old","all","GO","GO:0007268","chemical synaptic transmission",0.0107369099098304
+"DMR","epidermis","sun_in_old","all","GO","GO:0098916","anterograde trans-synaptic signaling",0.0107369099098304
+"DMR","epidermis","sun_in_old","all","GO","GO:0030667","secretory granule membrane",0.0107963136580545
+"DMR","epidermis","sun_in_old","all","GO","GO:0007204","positive regulation of cytosolic calcium ion concentration",0.0111137276343832
+"DMR","epidermis","sun_in_old","all","GO","GO:0034329","cell junction assembly",0.0119705096222221
+"DMR","epidermis","sun_in_old","all","GO","GO:0048666","neuron development",0.0121640840835661
+"DMR","epidermis","sun_in_old","all","GO","GO:0048667","cell morphogenesis involved in neuron differentiation",0.0122038304856806
+"DMR","epidermis","sun_in_old","all","GO","GO:0001653","peptide receptor activity",0.0125124968172573
+"DMR","epidermis","sun_in_old","all","GO","GO:0033993","response to lipid",0.0126313716066785
+"DMR","epidermis","sun_in_old","all","GO","GO:0051046","regulation of secretion",0.0126803117032093
+"DMR","epidermis","sun_in_old","all","GO","GO:0008236","serine-type peptidase activity",0.0129795757055727
+"DMR","epidermis","sun_in_old","all","GO","GO:0050808","synapse organization",0.0130716052960747
+"DMR","epidermis","sun_in_old","all","GO","GO:0019840","isoprenoid binding",0.0139567414144138
+"DMR","epidermis","sun_in_old","all","GO","GO:0070161","anchoring junction",0.0153433758986525
+"DMR","epidermis","sun_in_old","all","GO","GO:0090087","regulation of peptide transport",0.0153433758986525
+"DMR","epidermis","sun_in_old","all","GO","GO:0015370","solute:sodium symporter activity",0.0153433758986525
+"DMR","epidermis","sun_in_old","all","GO","GO:0003014","renal system process",0.0154977727759278
+"DMR","epidermis","sun_in_old","all","GO","GO:0002791","regulation of peptide secretion",0.0154977727759278
+"DMR","epidermis","sun_in_old","all","GO","GO:0042391","regulation of membrane potential",0.0163130492929331
+"DMR","epidermis","sun_in_old","all","GO","GO:0007423","sensory organ development",0.0163130492929331
+"DMR","epidermis","sun_in_old","all","GO","GO:0017171","serine hydrolase activity",0.0164154908748131
+"DMR","epidermis","sun_in_old","all","GO","GO:0007601","visual perception",0.0179142381501287
+"DMR","epidermis","sun_in_old","all","GO","GO:0043005","neuron projection",0.0184161267490265
+"DMR","epidermis","sun_in_old","all","GO","GO:0046717","acid secretion",0.0187835240871838
+"DMR","epidermis","sun_in_old","all","GO","GO:0005178","integrin binding",0.018807936436557
+"DMR","epidermis","sun_in_old","all","GO","GO:0032101","regulation of response to external stimulus",0.0188506758945027
+"DMR","epidermis","sun_in_old","all","GO","GO:1901342","regulation of vasculature development",0.0188506758945027
+"DMR","epidermis","sun_in_old","all","GO","GO:0010594","regulation of endothelial cell migration",0.0194674378179054
+"DMR","epidermis","sun_in_old","all","GO","GO:0007193","adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway",0.0194674378179054
+"DMR","epidermis","sun_in_old","all","GO","GO:0050839","cell adhesion molecule binding",0.0194674378179054
+"DMR","epidermis","sun_in_old","all","GO","GO:0071222","cellular response to lipopolysaccharide",0.0195831161284383
+"DMR","epidermis","sun_in_old","all","GO","GO:0034702","monoatomic ion channel complex",0.0199280717521581
+"DMR","epidermis","sun_in_old","all","GO","GO:0007517","muscle organ development",0.020150973728782
+"DMR","epidermis","sun_in_old","all","GO","GO:0050673","epithelial cell proliferation",0.0202437724967562
+"DMR","epidermis","sun_in_old","all","GO","GO:0048812","neuron projection morphogenesis",0.0202437724967562
+"DMR","epidermis","sun_in_old","all","GO","GO:0090276","regulation of peptide hormone secretion",0.0212820244344107
+"DMR","epidermis","sun_in_old","all","GO","GO:0007189","adenylate cyclase-activating G protein-coupled receptor signaling pathway",0.0213019635763949
+"DMR","epidermis","sun_in_old","all","GO","GO:0032612","interleukin-1 production",0.0213019635763949
+"DMR","epidermis","sun_in_old","all","GO","GO:0032652","regulation of interleukin-1 production",0.0213019635763949
+"DMR","epidermis","sun_in_old","all","GO","GO:1990138","neuron projection extension",0.0213019635763949
+"DMR","epidermis","sun_in_old","all","GO","GO:0045178","basal part of cell",0.0220718307932843
+"DMR","epidermis","sun_in_old","all","GO","GO:0050953","sensory perception of light stimulus",0.0225988984773285
+"DMR","epidermis","sun_in_old","all","GO","GO:0061564","axon development",0.0225988984773285
+"DMR","epidermis","sun_in_old","all","GO","GO:0046903","secretion",0.0231569693432824
+"DMR","epidermis","sun_in_old","all","GO","GO:0007631","feeding behavior",0.0235558656999454
+"DMR","epidermis","sun_in_old","all","GO","GO:0003779","actin binding",0.0236505275164012
+"DMR","epidermis","sun_in_old","all","GO","GO:0050896","response to stimulus",0.0236519539908085
+"DMR","epidermis","sun_in_old","all","GO","GO:0022600","digestive system process",0.0236519539908085
+"DMR","epidermis","sun_in_old","all","GO","GO:0007610","behavior",0.025688950624681
+"DMR","epidermis","sun_in_old","all","GO","GO:0009611","response to wounding",0.0284324889937998
+"DMR","epidermis","sun_in_old","all","GO","GO:0120039","plasma membrane bounded cell projection morphogenesis",0.0284324889937998
+"DMR","epidermis","sun_in_old","all","GO","GO:0034703","cation channel complex",0.0284324889937998
+"DMR","epidermis","sun_in_old","all","GO","GO:1903035","negative regulation of response to wounding",0.0285193077060314
+"DMR","epidermis","sun_in_old","all","GO","GO:0045765","regulation of angiogenesis",0.0293539596740641
+"DMR","epidermis","sun_in_old","all","GO","GO:0007586","digestion",0.0298675315058969
+"DMR","epidermis","sun_in_old","all","GO","GO:0002237","response to molecule of bacterial origin",0.030880653249982
+"DMR","epidermis","sun_in_old","all","GO","GO:0050767","regulation of neurogenesis",0.0319572867326684
+"DMR","epidermis","sun_in_old","all","GO","GO:0009954","proximal/distal pattern formation",0.0324131313888528
+"DMR","epidermis","sun_in_old","all","GO","GO:0090520","sphingolipid mediated signaling pathway",0.0324131313888528
+"DMR","epidermis","sun_in_old","all","GO","GO:0006909","phagocytosis",0.0326254497904628
+"DMR","epidermis","sun_in_old","all","GO","GO:0045595","regulation of cell differentiation",0.0346668435162742
+"DMR","epidermis","sun_in_old","all","GO","GO:0009925","basal plasma membrane",0.0346668435162742
+"DMR","epidermis","sun_in_old","all","GO","GO:0019722","calcium-mediated signaling",0.0353524808496902
+"DMR","epidermis","sun_in_old","all","GO","GO:0141124","intracellular signaling cassette",0.0353524808496902
+"DMR","epidermis","sun_in_old","all","GO","GO:0015850","organic hydroxy compound transport",0.0365255371369248
+"DMR","epidermis","sun_in_old","all","GO","GO:0048858","cell projection morphogenesis",0.0369874402365022
+"DMR","epidermis","sun_in_old","all","GO","GO:0005245","voltage-gated calcium channel activity",0.0374026923284131
+"DMR","epidermis","sun_in_old","all","GO","GO:0071216","cellular response to biotic stimulus",0.038364113164939
+"DMR","epidermis","sun_in_old","all","GO","GO:0032611","interleukin-1 beta production",0.0386580678875979
+"DMR","epidermis","sun_in_old","all","GO","GO:0032651","regulation of interleukin-1 beta production",0.0386580678875979
+"DMR","epidermis","sun_in_old","all","GO","GO:0048143","astrocyte activation",0.040077562532525
+"DMR","epidermis","sun_in_old","all","GO","GO:0060537","muscle tissue development",0.041116895089571
+"DMR","epidermis","sun_in_old","all","GO","GO:0002274","myeloid leukocyte activation",0.0412419570118699
+"DMR","epidermis","sun_in_old","all","GO","GO:0005262","calcium channel activity",0.0421159480185732
+"DMR","epidermis","sun_in_old","all","GO","GO:0003376","sphingosine-1-phosphate receptor signaling pathway",0.0421159480185732
+"DMR","epidermis","sun_in_old","all","GO","GO:0003012","muscle system process",0.0421201144637651
+"DMR","epidermis","sun_in_old","all","GO","GO:0014706","striated muscle tissue development",0.0426068047819105
+"DMR","epidermis","sun_in_old","all","GO","GO:0022617","extracellular matrix disassembly",0.0428346720202322
+"DMR","epidermis","sun_in_old","all","GO","GO:0001504","neurotransmitter uptake",0.0428946248744748
+"DMR","epidermis","sun_in_old","all","GO","GO:0001508","action potential",0.0429804620248867
+"DMR","epidermis","sun_in_old","all","GO","GO:0060562","epithelial tube morphogenesis",0.043759918333621
+"DMR","epidermis","sun_in_old","all","GO","GO:0005343","organic acid:sodium symporter activity",0.044423466617835
+"DMR","epidermis","sun_in_old","all","GO","GO:0048568","embryonic organ development",0.044423466617835
+"DMR","epidermis","sun_in_old","all","GO","GO:2000026","regulation of multicellular organismal development",0.0466459346849128
+"DMR","epidermis","sun_in_old","all","GO","GO:0043010","camera-type eye development",0.047637133286776
+"DMR","epidermis","sun_in_old","all","GO","GO:0010817","regulation of hormone levels",0.0479114740803633
+"DMR","epidermis","sun_in_old","all","GO","GO:0005179","hormone activity",0.0481365239817186
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04020","Calcium signaling pathway",0.000355372304333249
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04072","Phospholipase D signaling pathway",0.000426894312360671
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04082","Neuroactive ligand signaling",0.00250584617851928
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04750","Inflammatory mediator regulation of TRP channels",0.0114648092586196
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04015","Rap1 signaling pathway",0.0134754940611089
+"DMR","epidermis","sun_in_old","all","KEGG","hsa05150","Staphylococcus aureus infection",0.0166943553937144
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04514","Cell adhesion molecule (CAM) interaction",0.0166943553937144
+"DMR","epidermis","sun_in_old","all","KEGG","hsa05414","Dilated cardiomyopathy",0.0213383799909702
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04024","cAMP signaling pathway",0.0213383799909702
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04518","Integrin signaling",0.0243931459945165
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04670","Leukocyte transendothelial migration",0.0347097368896004
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04261","Adrenergic signaling in cardiomyocytes",0.0347097368896004
+"DMR","epidermis","sun_in_old","all","KEGG","hsa00360","Phenylalanine metabolism",0.0347097368896004
+"DMR","epidermis","sun_in_old","all","KEGG","hsa05410","Hypertrophic cardiomyopathy",0.0347097368896004
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04060","Cytokine-cytokine receptor interaction",0.0347097368896004
+"DMR","epidermis","sun_in_old","all","KEGG","hsa04820","Cytoskeleton in muscle cells",0.0364461513007059
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0008528","G protein-coupled peptide receptor activity",4.60903386261688e-05
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0060078","regulation of postsynaptic membrane potential",7.70635512555323e-05
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0001653","peptide receptor activity",0.000175510523974174
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0022824","transmitter-gated monoatomic ion channel activity",0.000218404804445485
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0022835","transmitter-gated channel activity",0.000218404804445485
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007154","cell communication",0.000219928647590167
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0005249","voltage-gated potassium channel activity",0.000429232736142428
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0023052","signaling",0.000534344441315775
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007200","phospholipase C-activating G protein-coupled receptor signaling pathway",0.00101308941512913
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0009582","detection of abiotic stimulus",0.00133659118110462
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0032228","regulation of synaptic transmission, GABAergic",0.00137817685764921
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:1904315","transmitter-gated monoatomic ion channel activity involved in regulation of postsynaptic membrane potential",0.00151668773007452
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0009581","detection of external stimulus",0.00164623778355679
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0008324","monoatomic cation transmembrane transporter activity",0.00177259010780711
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:1903231","mRNA base-pairing post-transcriptional repressor activity",0.00219189946392305
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0051932","synaptic transmission, GABAergic",0.00249818967105987
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0051606","detection of stimulus",0.00252578557962431
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0034705","potassium channel complex",0.00258208235599143
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0003012","muscle system process",0.00264309953998126
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0031047","regulatory ncRNA-mediated gene silencing",0.00280163054560748
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0099572","postsynaptic specialization",0.0029411732426087
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0045664","regulation of neuron differentiation",0.00320974672283695
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0060562","epithelial tube morphogenesis",0.00353644487111098
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0035567","non-canonical Wnt signaling pathway",0.00364612318808569
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0043410","positive regulation of MAPK cascade",0.00429296119091524
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0006936","muscle contraction",0.00523709492154183
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0048858","cell projection morphogenesis",0.00574798279398582
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007601","visual perception",0.00579045310917407
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0031644","regulation of nervous system process",0.00579374380304798
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0034703","cation channel complex",0.00617132133787475
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0050953","sensory perception of light stimulus",0.00731819225616376
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0050906","detection of stimulus involved in sensory perception",0.00773481940051531
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0003013","circulatory system process",0.00778200388391216
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0001708","cell fate specification",0.00962695881235582
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0050890","cognition",0.00962695881235582
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:1902495","transmembrane transporter complex",0.0116599230883068
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0051953","negative regulation of amine transport",0.0119675230656209
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0050951","sensory perception of temperature stimulus",0.0126268411237799
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0021953","central nervous system neuron differentiation",0.0128936373772591
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0005104","fibroblast growth factor receptor binding",0.0138243436352324
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0006813","potassium ion transport",0.0141491363107703
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0060079","excitatory postsynaptic potential",0.0144173474661659
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0010975","regulation of neuron projection development",0.0147430553550737
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0043235","signaling receptor complex",0.0149238118420097
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0009954","proximal/distal pattern formation",0.0154084910658219
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0071625","vocalization behavior",0.0154084910658219
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0061053","somite development",0.0170858671936873
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0050806","positive regulation of synaptic transmission",0.0173549328098769
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0034329","cell junction assembly",0.0182735353965545
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0008076","voltage-gated potassium channel complex",0.0187355258560716
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0099505","regulation of presynaptic membrane potential",0.0200207512623739
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0099565","chemical synaptic transmission, postsynaptic",0.0207897363330179
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0031032","actomyosin structure organization",0.0213445460793372
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007411","axon guidance",0.0216404795882891
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0001656","metanephros development",0.021759333998077
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0035255","ionotropic glutamate receptor binding",0.021791987386858
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:1990351","transporter complex",0.0218323370444866
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0001508","action potential",0.0227775550505873
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0097447","dendritic tree",0.0241051129355748
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0060560","developmental growth involved in morphogenesis",0.0241386565162013
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0045229","external encapsulating structure organization",0.0242004250257754
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0070848","response to growth factor",0.0244447224779402
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0030425","dendrite",0.0250938476721024
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007193","adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway",0.0251643610860994
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0030198","extracellular matrix organization",0.0257753778596985
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0061326","renal tubule development",0.0272810596158186
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0043062","extracellular structure organization",0.027397840253987
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0060322","head development",0.027397840253987
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0071805","potassium ion transmembrane transport",0.027397840253987
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0022603","regulation of anatomical structure morphogenesis",0.027397840253987
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0045666","positive regulation of neuron differentiation",0.0276251683171402
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007611","learning or memory",0.0279379098219901
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0097485","neuron projection guidance",0.0281834792098358
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007420","brain development",0.0283280662573478
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0098794","postsynapse",0.0289184960125186
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0072078","nephron tubule morphogenesis",0.0289699272676656
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0001217","DNA-binding transcription repressor activity",0.029291423858105
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0150063","visual system development",0.0298845188306066
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0051952","regulation of amine transport",0.0301246852834816
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0061333","renal tubule morphogenesis",0.0302451370567463
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0009792","embryo development ending in birth or egg hatching",0.030910260841576
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0001654","eye development",0.0312616644861325
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0071363","cellular response to growth factor stimulus",0.0312616644861325
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:1903522","regulation of blood circulation",0.0312616644861325
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0009914","hormone transport",0.0312616644861325
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0051960","regulation of nervous system development",0.0325451092436888
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0043009","chordate embryonic development",0.0372066831178715
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007620","copulation",0.0388587427858231
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0008201","heparin binding",0.0388587427858231
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007339","binding of sperm to zona pellucida",0.0402349597937892
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0007165","signal transduction",0.0402349597937892
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0060429","epithelium development",0.0402349597937892
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0099507","ligand-gated monoatomic ion channel activity involved in regulation of presynaptic membrane potential",0.0402349597937892
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0009897","external side of plasma membrane",0.0402349597937892
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0072080","nephron tubule development",0.0405395005491262
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0016048","detection of temperature stimulus",0.0410339123891837
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0071542","dopaminergic neuron differentiation",0.0422212197414283
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0002043","blood vessel endothelial cell proliferation involved in sprouting angiogenesis",0.0422212197414283
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0017046","peptide hormone binding",0.0441375973118395
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0045597","positive regulation of cell differentiation",0.0441375973118395
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0016339","calcium-dependent cell-cell adhesion",0.0452119133142356
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0061037","negative regulation of cartilage development",0.0467602253517442
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0150034","distal axon",0.0470950060711844
+"DMR","epidermis","oldexp_vs_youngprot","all","GO","GO:0140352","export from cell",0.0499910491399281
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa04020","Calcium signaling pathway",0.00039520334517091
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa05033","Nicotine addiction",0.00156286396087647
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa04514","Cell adhesion molecule (CAM) interaction",0.0043494195439105
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa04015","Rap1 signaling pathway",0.00621179827778326
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa04024","cAMP signaling pathway",0.00656929810077998
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa05224","Breast cancer",0.0173077935516361
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa04518","Integrin signaling",0.0264396876841988
+"DMR","epidermis","oldexp_vs_youngprot","all","KEGG","hsa04072","Phospholipase D signaling pathway",0.0412244960791217
+"DMR","dermis","age_in_protected","all","GO","GO:0030073","insulin secretion",0.00105712733631189
+"DMR","dermis","age_in_protected","all","GO","GO:0021983","pituitary gland development",0.00131609946525582
+"DMR","dermis","age_in_protected","all","GO","GO:0005587","collagen type IV trimer",0.00197513326163936
+"DMR","dermis","age_in_protected","all","GO","GO:0140154","chicken-wire-like collagen network",0.00197513326163936
+"DMR","dermis","age_in_protected","all","GO","GO:0050796","regulation of insulin secretion",0.0075368895598325
+"DMR","dermis","age_in_protected","all","GO","GO:0090277","positive regulation of peptide hormone secretion",0.00934415886567568
+"DMR","dermis","age_in_protected","all","GO","GO:0098642","network-forming collagen trimer",0.00934415886567568
+"DMR","dermis","age_in_protected","all","GO","GO:0098645","complex of network-forming collagens",0.00934415886567568
+"DMR","dermis","age_in_protected","all","GO","GO:0002793","positive regulation of peptide secretion",0.0100350091278411
+"DMR","dermis","age_in_protected","all","GO","GO:0030324","lung development",0.0126467860549125
+"DMR","dermis","age_in_protected","all","GO","GO:0044331","cell-cell adhesion mediated by cadherin",0.0126467860549125
+"DMR","dermis","age_in_protected","all","GO","GO:0032590","dendrite membrane",0.0164861018915519
+"DMR","dermis","age_in_protected","all","GO","GO:0030323","respiratory tube development",0.0164861018915519
+"DMR","dermis","age_in_protected","all","GO","GO:0071326","cellular response to monosaccharide stimulus",0.0169856210685972
+"DMR","dermis","age_in_protected","all","GO","GO:0060429","epithelium development",0.0197450526150395
+"DMR","dermis","age_in_protected","all","GO","GO:0034705","potassium channel complex",0.0221123308047244
+"DMR","dermis","age_in_protected","all","GO","GO:0071322","cellular response to carbohydrate stimulus",0.0231683409843898
+"DMR","dermis","age_in_protected","all","GO","GO:0022843","voltage-gated monoatomic cation channel activity",0.0243814991625045
+"DMR","dermis","age_in_protected","all","GO","GO:0071333","cellular response to glucose stimulus",0.0281558388072565
+"DMR","dermis","age_in_protected","all","GO","GO:0007416","synapse assembly",0.0353150251307108
+"DMR","dermis","age_in_protected","all","GO","GO:0071331","cellular response to hexose stimulus",0.0361223989373165
+"DMR","dermis","age_in_protected","all","GO","GO:0060541","respiratory system development",0.0370486299450462
+"DMR","dermis","age_in_protected","all","GO","GO:0060428","lung epithelium development",0.0440241610936934
+"DMR","dermis","age_in_protected","all","GO","GO:0005230","extracellular ligand-gated monoatomic ion channel activity",0.0475468030454791
+"DMR","dermis","age_in_protected","all","GO","GO:0034284","response to monosaccharide",0.0475468030454791
+"DMR","dermis","age_in_protected","all","GO","GO:0048521","negative regulation of behavior",0.0477420067160037
+"DMR","dermis","age_in_protected","all","GO","GO:0005244","voltage-gated monoatomic ion channel activity",0.0486668795571581
+"DMR","dermis","age_in_protected","all","GO","GO:0001822","kidney development",0.0486948542945591
+"DMR","dermis","age_in_protected","all","GO","GO:0008076","voltage-gated potassium channel complex",0.049336377907217
+"DMR","dermis","age_in_protected","all","GO","GO:1904956","regulation of midbrain dopaminergic neuron differentiation",0.049336377907217
+"DMR","dermis","age_in_protected","all","GO","GO:0051260","protein homooligomerization",0.049336377907217
+"DMR","dermis","sun_in_young","all","GO","GO:0045597","positive regulation of cell differentiation",0.00487948772572784
+"DMR","dermis","sun_in_young","all","GO","GO:0016442","RISC complex",0.00513278618373947
+"DMR","dermis","sun_in_young","all","GO","GO:0072079","nephron tubule formation",0.00513278618373947
+"DMR","dermis","sun_in_young","all","GO","GO:0060429","epithelium development",0.00530276269300551
+"DMR","dermis","sun_in_young","all","GO","GO:0031332","RNAi effector complex",0.00658618611113065
+"DMR","dermis","sun_in_young","all","GO","GO:0051094","positive regulation of developmental process",0.00663164251381873
+"DMR","dermis","sun_in_young","all","GO","GO:0071944","cell periphery",0.00878463551653893
+"DMR","dermis","sun_in_young","all","GO","GO:0005886","plasma membrane",0.00986340187387561
+"DMR","dermis","sun_in_young","all","GO","GO:0072078","nephron tubule morphogenesis",0.0103955924369925
+"DMR","dermis","sun_in_young","all","GO","GO:0061333","renal tubule morphogenesis",0.0110257548176528
+"DMR","dermis","sun_in_young","all","GO","GO:0008544","epidermis development",0.0114124022304752
+"DMR","dermis","sun_in_young","all","GO","GO:0072073","kidney epithelium development",0.0138076913299857
+"DMR","dermis","sun_in_young","all","GO","GO:0072028","nephron morphogenesis",0.0138076913299857
+"DMR","dermis","sun_in_young","all","GO","GO:0072088","nephron epithelium morphogenesis",0.0138076913299857
+"DMR","dermis","sun_in_young","all","GO","GO:0061326","renal tubule development",0.0138826984219959
+"DMR","dermis","sun_in_young","all","GO","GO:0030855","epithelial cell differentiation",0.0138826984219959
+"DMR","dermis","sun_in_young","all","GO","GO:1903231","mRNA base-pairing post-transcriptional repressor activity",0.0163033754135061
+"DMR","dermis","sun_in_young","all","GO","GO:0072080","nephron tubule development",0.0170950899077743
+"DMR","dermis","sun_in_young","all","GO","GO:0072210","metanephric nephron development",0.0227260784560347
+"DMR","dermis","sun_in_young","all","GO","GO:0072567","chemokine (C-X-C motif) ligand 2 production",0.0238639315811447
+"DMR","dermis","sun_in_young","all","GO","GO:2000341","regulation of chemokine (C-X-C motif) ligand 2 production",0.0238639315811447
+"DMR","dermis","sun_in_young","all","GO","GO:0050793","regulation of developmental process",0.0259101356828256
+"DMR","dermis","sun_in_young","all","GO","GO:0035194","regulatory ncRNA-mediated post-transcriptional gene silencing",0.0270805261371284
+"DMR","dermis","sun_in_young","all","GO","GO:0003228","atrial cardiac muscle tissue development",0.0294078711468086
+"DMR","dermis","sun_in_young","all","GO","GO:0035195","miRNA-mediated post-transcriptional gene silencing",0.0305768130853495
+"DMR","dermis","sun_in_young","all","GO","GO:0016441","post-transcriptional gene silencing",0.0333659462346034
+"DMR","dermis","sun_in_young","all","GO","GO:0001817","regulation of cytokine production",0.0333932342440751
+"DMR","dermis","sun_in_young","all","GO","GO:0035295","tube development",0.0333932342440751
+"DMR","dermis","sun_in_young","all","GO","GO:0072009","nephron epithelium development",0.0334722665763286
+"DMR","dermis","sun_in_young","all","GO","GO:0022603","regulation of anatomical structure morphogenesis",0.0357239577882204
+"DMR","dermis","sun_in_young","all","GO","GO:0060993","kidney morphogenesis",0.0359394792614576
+"DMR","dermis","sun_in_young","all","GO","GO:0030545","signaling receptor regulator activity",0.036146111474724
+"DMR","dermis","sun_in_young","all","GO","GO:0003007","heart morphogenesis",0.0394562846088256
+"DMR","dermis","sun_in_young","all","GO","GO:0007155","cell adhesion",0.0456806735768435
+"DMR","dermis","sun_in_young","all","GO","GO:0051240","positive regulation of multicellular organismal process",0.0456806735768435
+"DMR","dermis","sun_in_young","all","GO","GO:0051239","regulation of multicellular organismal process",0.0456806735768435
+"DMR","dermis","sun_in_young","all","GO","GO:0001816","cytokine production",0.0456806735768435
+"DMR","dermis","sun_in_old","all","GO","GO:0030154","cell differentiation",0.000404041548109957
+"DMR","dermis","sun_in_old","all","GO","GO:0048869","cellular developmental process",0.000405892728093591
+"DMR","dermis","sun_in_old","all","GO","GO:0001228","DNA-binding transcription activator activity, RNA polymerase II-specific",0.000907602867260035
+"DMR","dermis","sun_in_old","all","GO","GO:0050793","regulation of developmental process",0.00146762799818326
+"DMR","dermis","sun_in_old","all","GO","GO:1905330","regulation of morphogenesis of an epithelium",0.00258887855684059
+"DMR","dermis","sun_in_old","all","GO","GO:0001654","eye development",0.00263269674384706
+"DMR","dermis","sun_in_old","all","GO","GO:0045596","negative regulation of cell differentiation",0.0028489954794472
+"DMR","dermis","sun_in_old","all","GO","GO:0072210","metanephric nephron development",0.00314153398842113
+"DMR","dermis","sun_in_old","all","GO","GO:0150063","visual system development",0.00314153398842113
+"DMR","dermis","sun_in_old","all","GO","GO:0060429","epithelium development",0.00379675286961465
+"DMR","dermis","sun_in_old","all","GO","GO:0090189","regulation of branching involved in ureteric bud morphogenesis",0.00379675286961465
+"DMR","dermis","sun_in_old","all","GO","GO:0051093","negative regulation of developmental process",0.00472288602808091
+"DMR","dermis","sun_in_old","all","GO","GO:2000027","regulation of animal organ morphogenesis",0.00526587246169068
+"DMR","dermis","sun_in_old","all","GO","GO:0014033","neural crest cell differentiation",0.00573404220382246
+"DMR","dermis","sun_in_old","all","GO","GO:0048880","sensory system development",0.00573404220382246
+"DMR","dermis","sun_in_old","all","GO","GO:0060688","regulation of morphogenesis of a branching structure",0.00596973624676454
+"DMR","dermis","sun_in_old","all","GO","GO:0090190","positive regulation of branching involved in ureteric bud morphogenesis",0.00676357069697302
+"DMR","dermis","sun_in_old","all","GO","GO:0072073","kidney epithelium development",0.00685974206710963
+"DMR","dermis","sun_in_old","all","GO","GO:2000026","regulation of multicellular organismal development",0.00750840692211544
+"DMR","dermis","sun_in_old","all","GO","GO:0010556","regulation of macromolecule biosynthetic process",0.00862449856762193
+"DMR","dermis","sun_in_old","all","GO","GO:0043010","camera-type eye development",0.00862449856762193
+"DMR","dermis","sun_in_old","all","GO","GO:0010468","regulation of gene expression",0.00862449856762193
+"DMR","dermis","sun_in_old","all","GO","GO:0035051","cardiocyte differentiation",0.00862449856762193
+"DMR","dermis","sun_in_old","all","GO","GO:0061333","renal tubule morphogenesis",0.00862449856762193
+"DMR","dermis","sun_in_old","all","GO","GO:0010557","positive regulation of macromolecule biosynthetic process",0.00923937784793271
+"DMR","dermis","sun_in_old","all","GO","GO:0048592","eye morphogenesis",0.0093717759975676
+"DMR","dermis","sun_in_old","all","GO","GO:0009891","positive regulation of biosynthetic process",0.0103848939274816
+"DMR","dermis","sun_in_old","all","GO","GO:0009889","regulation of biosynthetic process",0.0111688403713418
+"DMR","dermis","sun_in_old","all","GO","GO:0060537","muscle tissue development",0.0113327540576048
+"DMR","dermis","sun_in_old","all","GO","GO:0019219","regulation of nucleobase-containing compound metabolic process",0.0138334895103298
+"DMR","dermis","sun_in_old","all","GO","GO:0048018","receptor ligand activity",0.0139736695837383
+"DMR","dermis","sun_in_old","all","GO","GO:0090183","regulation of kidney development",0.0146626696938903
+"DMR","dermis","sun_in_old","all","GO","GO:0061061","muscle structure development",0.0147302996556019
+"DMR","dermis","sun_in_old","all","GO","GO:0008284","positive regulation of cell population proliferation",0.0147358042714672
+"DMR","dermis","sun_in_old","all","GO","GO:1905332","positive regulation of morphogenesis of an epithelium",0.0151246126992715
+"DMR","dermis","sun_in_old","all","GO","GO:0051094","positive regulation of developmental process",0.0156497987501945
+"DMR","dermis","sun_in_old","all","GO","GO:0072171","mesonephric tubule morphogenesis",0.0158015509723064
+"DMR","dermis","sun_in_old","all","GO","GO:0048844","artery morphogenesis",0.0161603906875511
+"DMR","dermis","sun_in_old","all","GO","GO:0042476","odontogenesis",0.0164667002207815
+"DMR","dermis","sun_in_old","all","GO","GO:0072009","nephron epithelium development",0.0173011293236766
+"DMR","dermis","sun_in_old","all","GO","GO:0045597","positive regulation of cell differentiation",0.0176414008477597
+"DMR","dermis","sun_in_old","all","GO","GO:0060993","kidney morphogenesis",0.0193617536262192
+"DMR","dermis","sun_in_old","all","GO","GO:0051240","positive regulation of multicellular organismal process",0.0207511958046726
+"DMR","dermis","sun_in_old","all","GO","GO:0048646","anatomical structure formation involved in morphogenesis",0.0219040318467138
+"DMR","dermis","sun_in_old","all","GO","GO:0045893","positive regulation of DNA-templated transcription",0.022278282050292
+"DMR","dermis","sun_in_old","all","GO","GO:0005667","transcription regulator complex",0.0222856944525555
+"DMR","dermis","sun_in_old","all","GO","GO:0048736","appendage development",0.0222856944525555
+"DMR","dermis","sun_in_old","all","GO","GO:0060173","limb development",0.0222856944525555
+"DMR","dermis","sun_in_old","all","GO","GO:1902680","positive regulation of RNA biosynthetic process",0.0226956152133153
+"DMR","dermis","sun_in_old","all","GO","GO:0048864","stem cell development",0.0228514927498437
+"DMR","dermis","sun_in_old","all","GO","GO:0001656","metanephros development",0.0232618065602785
+"DMR","dermis","sun_in_old","all","GO","GO:0051239","regulation of multicellular organismal process",0.0236458675774148
+"DMR","dermis","sun_in_old","all","GO","GO:0030546","signaling receptor activator activity",0.0245730513191998
+"DMR","dermis","sun_in_old","all","GO","GO:0043583","ear development",0.0245730513191998
+"DMR","dermis","sun_in_old","all","GO","GO:0001657","ureteric bud development",0.0251654826253552
+"DMR","dermis","sun_in_old","all","GO","GO:0001763","morphogenesis of a branching structure",0.0281104670710646
+"DMR","dermis","sun_in_old","all","GO","GO:0072163","mesonephric epithelium development",0.0281104670710646
+"DMR","dermis","sun_in_old","all","GO","GO:0072164","mesonephric tubule development",0.0281104670710646
+"DMR","dermis","sun_in_old","all","GO","GO:0072006","nephron development",0.0282716120488316
+"DMR","dermis","sun_in_old","all","GO","GO:0072273","metanephric nephron morphogenesis",0.0297298171183485
+"DMR","dermis","sun_in_old","all","GO","GO:0008544","epidermis development",0.0323449995506056
+"DMR","dermis","sun_in_old","all","GO","GO:0014032","neural crest cell development",0.0354504075773203
+"DMR","dermis","sun_in_old","all","GO","GO:0048483","autonomic nervous system development",0.0415001991561237
+"DMR","dermis","sun_in_old","all","GO","GO:0060675","ureteric bud morphogenesis",0.0415001991561237
+"DMR","dermis","sun_in_old","all","GO","GO:0061307","cardiac neural crest cell differentiation involved in heart development",0.0415001991561237
+"DMR","dermis","sun_in_old","all","GO","GO:0061308","cardiac neural crest cell development involved in heart development",0.0415001991561237
+"DMR","dermis","sun_in_old","all","GO","GO:0061309","cardiac neural crest cell development involved in outflow tract morphogenesis",0.0415001991561237
+"DMR","dermis","sun_in_old","all","GO","GO:0060840","artery development",0.0418778589922619
+"DMR","dermis","sun_in_old","all","GO","GO:0048048","embryonic eye morphogenesis",0.0424666550999376
+"DMR","dermis","sun_in_old","all","GO","GO:0048863","stem cell differentiation",0.043249373752579
+"DMR","dermis","sun_in_old","all","GO","GO:0072001","renal system development",0.043249373752579
+"DMR","dermis","sun_in_old","all","GO","GO:0048729","tissue morphogenesis",0.0434248965608008
+"DMR","dermis","sun_in_old","all","GO","GO:0061138","morphogenesis of a branching epithelium",0.0459970401919802
+"DMR","dermis","sun_in_old","all","GO","GO:0030545","signaling receptor regulator activity",0.0459970401919802
+"DMR","dermis","sun_in_old","all","GO","GO:0051254","positive regulation of RNA metabolic process",0.0459970401919802
+"DMR","dermis","sun_in_old","all","GO","GO:1902046","positive regulation of Fas signaling pathway",0.0459970401919802
+"DMR","dermis","sun_in_old","all","GO","GO:0001227","DNA-binding transcription repressor activity, RNA polymerase II-specific",0.0459970401919802
+"DMR","dermis","sun_in_old","all","GO","GO:0001822","kidney development",0.0472077517512008
+"DMR","dermis","sun_in_old","all","KEGG","hsa04550","Signaling pathways regulating pluripotency of stem cells",0.038147643955087
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0048705","skeletal system morphogenesis",0.00175037900445703
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0005694","chromosome",0.0168524872705038
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0055013","cardiac muscle cell development",0.020058224143446
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0001217","DNA-binding transcription repressor activity",0.024306169534355
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0003677","DNA binding",0.0252115496797219
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0060037","pharyngeal system development",0.0291347359633017
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0001227","DNA-binding transcription repressor activity, RNA polymerase II-specific",0.0291347359633017
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0055006","cardiac cell development",0.0318479190520062
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0003357","noradrenergic neuron differentiation",0.0325749582410395
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0048565","digestive tract development",0.0359011844867459
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0048874","host-mediated modulation of intestinal microbiota composition",0.0374612760489911
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0044304","main axon",0.0384596403044068
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0099612","protein localization to axon",0.0394857371201473
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0045944","positive regulation of transcription by RNA polymerase II",0.0415945358820552
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0005667","transcription regulator complex",0.0471058845768025
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0006584","catecholamine metabolic process",0.0479380904482001
+"DMR","dermis","oldexp_vs_youngprot","all","GO","GO:0009712","catechol-containing compound metabolic process",0.0479380904482001

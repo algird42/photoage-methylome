@@ -1,0 +1,5 @@
+"replication","discovery","n_top","n_tested","pct_same_dir","pct_p05_same_dir","spearman_effect"
+"emtab4385","GSE51954 epidermis age_in_protected",1000,998,100,99.9,0.735
+"gse90124","GSE51954 epidermis age_in_protected",1000,1000,95.7,80,0.628
+"emtab4385","GSE51954 epidermis age_in_exposed",1000,998,100,99.7,0.842
+"gse90124","GSE51954 epidermis age_in_exposed",1000,1000,93.1,68.2,0.521

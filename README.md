@@ -8,13 +8,15 @@
 ## Как воспроизвести
 ```r
 renv::restore()
-targets::tar_make()
-quarto::quarto_render("reports")
+targets::tar_make()   # GSE51954 скачивается сам; когорты репликации — см. ниже
+```
+```bash
+quarto render reports  # сайт в reports/_site; страницы заморожены (reports/_freeze)
 ```
 
 ## Структура
 - `_targets.R` — пайплайн
-- `R/` — функции по шагам: download, qc, normalize, dmp, dmr, clocks, deconv, enrich
+- `R/` — функции по шагам: download, qc, normalize, dmp, dmr, clocks, deconv, episcore, enrich, replication
 - `config/config.yaml` — параметры
 - `data/` — сырые и обработанные данные (не в git)
 - `results/` — лёгкие таблицы результатов
@@ -30,7 +32,7 @@ quarto::quarto_render("reports")
 - Пакет `fs` без системной libuv: `USE_BUNDLED_LIBUV=1`.
 - Память: ноутбук 15 ГБ. `.Renviron` фиксирует 1 поток BLAS, BMIQ/блоки/CellDMC идут в 2 процесса,
   targets держит в памяти только нужное (`memory = "transient"`). Запуск с лимитом:
-  `systemd-run --user --scope -p MemoryMax=9G -p MemorySwapMax=0 Rscript -e 'targets::tar_make()'`.
+  `systemd-run --user --scope -p MemoryMax=8G -p MemorySwapMax=1G Rscript -e 'targets::tar_make()'`.
 
 ## Данные и этапы
 - **GSE51954**: на GEO нет IDAT, поэтому пайплайн стартует с ненормализованной beta-матрицы
@@ -44,3 +46,21 @@ quarto::quarto_render("reports")
   эпигенетические часы (methylclock: Horvath, Skin&Blood, Hannum, PhenoAge, BLUP, EN, DunedinPACE,
   epiTOC2), деконволюция (EpiDISH RPC + иерархический hEpiDISH; EpiSCORE skin-референс из
   коммита `2e8cf607` репозитория aet21/EpiSCORE), DMP/DMR с поправкой на Epi+Fib, CellDMC.
+- **Этап 4**: обогащение GO/KEGG (missMethyl `gometh`/`gsameth` для DMP, `goregion`/`gsaregion`
+  для DMR, KEGG скачивается один раз), до и после поправки на состав; репликация возрастных
+  изменений в двух когортах (прямая: DMP/DMR GSE51954 → когорта, обратная: топ-1000 DMP когорты →
+  GSE51954), часы в когортах, Quarto-отчёт.
+  - **E-MTAB-4385** (ArrayExpress, эпидермис предплечья, 108 IDAT-пар): скачать SDRF и IDAT в
+    `data/raw/E-MTAB-4385/`. Один IDAT (`10006823042_R03C01_Grn.idat`) обрезан в самом архиве EBI,
+    образец пропускается → 107. minfi чтение и Noob кусками по 20 образцов.
+  - **GSE90124** (TwinsUK, 322 образца кожи): `GSE90124_betasProcessed_Non-normalisedValues_322samples_2016.txt.gz`
+    (1,1 ГБ) и заголовок series matrix в `data/raw/GSE90124/`. BMIQ кусками по 40 образцов,
+    limma кусками по 50 тыс. проб (иначе > 8 ГБ); корреляция внутри пары близнецов оценивается на
+    20 тыс. случайных проб.
+
+## Отчёт и публикация
+`reports/` — Quarto-сайт (9 страниц). Результаты заморожены в `reports/_freeze`, рисунки скопированы
+в `reports/figs`, поэтому в CI R не нужен. `.github/workflows/publish.yml` рендерит сайт и публикует
+его на GitHub Pages; запускается вручную (Actions → Publish report). Pages для приватного
+репозитория требует платного плана — после открытия репозитория включить Settings → Pages →
+Source = GitHub Actions и триггер `push` в workflow.

@@ -43,7 +43,36 @@ list(
   tar_target(dmr_adj, run_dmrcate(dmp_adj, cfg$dmr, cfg$dmp)),
   tar_target(dmr_adj_summary, report_dmr(dmr_adj, prefix = "dmr_adj")),
   tar_target(dmr_lost, lost_dmrs(dmr, dmr_adj, "results/dmr/dmr_lost_after_composition_adj.csv.gz")),
-  tar_target(celldmc, run_celldmc(beta_norm, pheno, fractions, cores = 2))
+  tar_target(celldmc, run_celldmc(beta_norm, pheno, fractions, cores = 2)),
 
-  # TODO (stage 4): enrichment (missMethyl), replication (E-MTAB-4385, GSE90124), Quarto report
+  # stage 4: enrichment
+  tar_target(kegg, fetch_kegg()),
+  tar_target(enrich_dmp, run_gometh(dmp, cfg$dmp, kegg, "main")),
+  tar_target(enrich_dmp_adj, run_gometh(dmp_adj, cfg$dmp, kegg, "adjusted")),
+  tar_target(enrich_dmr, run_goregion(dmr, rownames(beta_norm), kegg, "main")),
+  tar_target(enrich_dmr_adj, run_goregion(dmr_adj, rownames(beta_norm), kegg, "adjusted")),
+  tar_target(enrichment, report_enrichment(enrich_dmp, enrich_dmp_adj, enrich_dmr, enrich_dmr_adj)),
+
+  # stage 4: replication of age effects (files downloaded outside the pipeline, see README)
+  tar_target(emtab_sdrf, "data/raw/E-MTAB-4385/E-MTAB-4385.sdrf.txt", format = "file"),
+  tar_target(emtab_pheno, pheno_emtab(emtab_sdrf)),
+  tar_target(emtab_raw, read_emtab("data/raw/E-MTAB-4385", emtab_pheno, cfg$qc)),
+  tar_target(emtab_beta, prepare_cohort(emtab_raw$b$beta, emtab_raw$qc, cfg$filter, "emtab4385")),
+  tar_target(emtab_age, fit_age(emtab_beta, emtab_pheno, covars = "batch")),
+  tar_target(g90124_header, "data/raw/GSE90124/GSE90124_series_matrix_header.txt", format = "file"),
+  tar_target(g90124_file, "data/raw/GSE90124/GSE90124_betasProcessed_Non-normalisedValues_322samples_2016.txt.gz", format = "file"),
+  tar_target(g90124_pheno, pheno_gse90124(g90124_header)),
+  tar_target(g90124_raw, read_gse90124(g90124_file, g90124_pheno)),
+  tar_target(g90124_beta, prepare_cohort_chunked(g90124_raw, cfg$filter, "gse90124")),
+  tar_target(g90124_age, fit_age(g90124_beta, g90124_pheno, covars = "chip", block = "twin_id")),
+  tar_target(age_exposed_51954, fit_age_exposed_51954(beta_norm, pheno)),
+  tar_target(rep_age_summary, age_dmp_summary(list(emtab4385 = emtab_age, gse90124 = g90124_age))),
+  tar_target(replication, replicate_age(dmp, age_exposed_51954, list(emtab4385 = emtab_age, gse90124 = g90124_age),
+                                        dmr, cfg$dmp)),
+  tar_target(rep_clocks, {
+    out <- rbind(clocks_cohort(emtab_beta, emtab_pheno, "emtab4385"),
+                 clocks_cohort(g90124_beta, g90124_pheno, "gse90124"))
+    utils::write.csv(out, "results/replication/clock_accuracy_replication.csv", row.names = FALSE)
+    out
+  })
 )

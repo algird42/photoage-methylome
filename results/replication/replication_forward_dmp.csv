@@ -1,0 +1,13 @@
+"discovery","replication","direction","set","n_disc","n_tested","pct_same_dir","pct_p05_same_dir","pct_fdr05_same_dir","spearman_effect","binom_p_same_dir"
+"GSE51954 epidermis age_in_protected","emtab4385","all","DMP",17259,17253,97.2,92.8,91.4,0.781,4.94065645841247e-324
+"GSE51954 epidermis age_in_protected","emtab4385","hypo","DMP",3118,3116,94.2,87.8,86.3,0.477,0
+"GSE51954 epidermis age_in_protected","emtab4385","hyper","DMP",14141,14137,97.9,93.9,92.5,0.614,4.94065645841247e-324
+"GSE51954 epidermis age_in_protected","gse90124","all","DMP",17259,16959,91.8,45.8,19.1,0.639,4.94065645841247e-324
+"GSE51954 epidermis age_in_protected","gse90124","hypo","DMP",3118,3063,91.8,34,9.8,0.32,0
+"GSE51954 epidermis age_in_protected","gse90124","hyper","DMP",14141,13896,91.8,48.4,21.1,0.394,4.94065645841247e-324
+"GSE51954 epidermis age_in_exposed","emtab4385","all","DMP",40812,40794,99.6,97.2,95.7,0.913,4.94065645841247e-324
+"GSE51954 epidermis age_in_exposed","emtab4385","hypo","DMP",22527,22517,99.4,95.8,93.5,0.655,4.94065645841247e-324
+"GSE51954 epidermis age_in_exposed","emtab4385","hyper","DMP",18285,18277,99.8,98.9,98.3,0.684,4.94065645841247e-324
+"GSE51954 epidermis age_in_exposed","gse90124","all","DMP",40812,39895,70.7,23,7.7,0.562,4.94065645841247e-324
+"GSE51954 epidermis age_in_exposed","gse90124","hypo","DMP",22527,21984,57.6,8.8,1.7,0.063,1.56e-111
+"GSE51954 epidermis age_in_exposed","gse90124","hyper","DMP",18285,17911,86.9,40.4,15.2,0.31,4.94065645841247e-324

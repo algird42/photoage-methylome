@@ -1,0 +1,46 @@
+# Render the Quarto site from frozen results (reports/_freeze) and publish it
+# to GitHub Pages. No R is needed in CI: every page is pre-computed locally
+# (execute: freeze: auto) and committed together with reports/_freeze and
+# reports/figs.
+#
+# GitHub Pages on a private repository needs a paid plan. The workflow runs
+# only when started by hand until the repository is public; then switch on the
+# push trigger below and set Settings -> Pages -> Source = "GitHub Actions".
+name: Publish report
+
+on:
+  workflow_dispatch:
+  # push:
+  #   branches: [main]
+  #   paths: ["reports/**", "results/**"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render from freeze
+        run: quarto render reports
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: reports/_site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

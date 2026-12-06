@@ -1,0 +1,31 @@
+---
+title: "DMR и крупные блоки"
+---
+
+```{r}
+source("_common.R")
+```
+
+## DMR (DMRcate)
+
+DMRcate (λ = 1000, C = 2) на статистиках limma из модели с донором как случайным эффектом.
+
+```{r}
+tab(read_res("dmr", "dmr_summary.csv"))
+```
+
+После поправки на клеточный состав:
+
+```{r}
+tab(read_res("dmr", "dmr_adj_summary.csv"))
+tab(read_res("dmr", "dmr_lost_after_composition_adj_retained.csv"), caption = "% DMR, сохранившихся после поправки")
+```
+
+## Блоки (minfi blockFinder)
+
+Пожилая открытая кожа против молодой защищённой, `cpgCollapse` + `blockFinder`, 100 бутстрэп-перестановок.
+Vandiver et al. нашли 224 гипометилированных блока (~99 Мб) в эпидермисе и почти ничего в дерме.
+
+```{r}
+tab(read_res("blocks", "blocks_summary.csv"))
+```
