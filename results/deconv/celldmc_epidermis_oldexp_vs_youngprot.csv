@@ -1,0 +1,5 @@
+"cell","n_hypo","n_hyper","n_any"
+"Epi",0,0,0
+"Fib",0,1,1
+"IC",0,0,0
+"any (DMC flag)",NA,NA,1

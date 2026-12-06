@@ -1,0 +1,10 @@
+"epidish","episcore","layer","r"
+"Epi","Kera","all",0.994
+"Epi","Kera","epidermis",0.021
+"Epi","Kera","dermis",0.968
+"Fib","Fib","all",0.995
+"Fib","Fib","epidermis",NA
+"Fib","Fib","dermis",0.809
+"IC","ES_immune","all",0.984
+"IC","ES_immune","epidermis",-0.029
+"IC","ES_immune","dermis",0.96

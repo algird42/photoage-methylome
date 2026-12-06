@@ -1,0 +1,3 @@
+"layer","n_candidates","n_fwer05","n_hypo","n_hyper","mb_hypo","mb_total"
+"epidermis",2542,763,755,8,248,249.2
+"dermis",388,12,10,2,1.4,1.6

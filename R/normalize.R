@@ -7,7 +7,7 @@ probe_type <- function(ids) {
   ifelse(type == "I", 1L, 2L)
 }
 
-normalize_bmiq <- function(beta, cores = 4, out_dir = "results/qc") {
+normalize_bmiq <- function(beta, cores = 2, out_dir = "results/qc", plot_file = "bmiq_type_density.png") {
   design <- probe_type(rownames(beta))
   # load before forking: parallel first-time loads of HDF5Array race on a temp file
   loadNamespace("wateRmelon")
@@ -23,7 +23,7 @@ normalize_bmiq <- function(beta, cores = 4, out_dir = "results/qc") {
   dimnames(nbeta) <- dimnames(beta)
 
   dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
-  grDevices::png(file.path(out_dir, "bmiq_type_density.png"), width = 2000, height = 900, res = 150)
+  grDevices::png(file.path(out_dir, plot_file), width = 2000, height = 900, res = 150)
   graphics::par(mfrow = c(1, 2))
   for (m in list(list(beta, "raw"), list(nbeta, "BMIQ"))) {
     plot(NULL, xlim = c(0, 1), ylim = c(0, 6), xlab = "beta", ylab = "density",

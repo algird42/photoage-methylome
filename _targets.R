@@ -1,5 +1,6 @@
 library(targets)
-tar_option_set(packages = c("data.table", "yaml"))
+# memory: the laptop has 15 GB; keep only the targets a step needs in RAM
+tar_option_set(packages = c("data.table", "yaml"), memory = "transient", garbage_collection = TRUE)
 tar_source("R")
 
 # GSE51954 has no IDATs on GEO: the pipeline starts from the non-normalized
@@ -20,12 +21,29 @@ list(
   tar_target(beta_norm, normalize_bmiq(beta_filt)),
   tar_target(pca, pca_assoc(beta_norm, pheno)),
   tar_target(dmp, fit_dmp(beta_norm, pheno, cfg$dmp)),
-  tar_target(dmp_summary, report_dmp(dmp, cfg$dmp))
+  tar_target(dmp_summary, report_dmp(dmp, cfg$dmp)),
 
-  # TODO (stage 3+):
-  # tar_target(dmr, find_dmr(beta_norm, pheno, cfg$dmr)),         # DMRcate
-  # tar_target(clocks, estimate_clocks(beta_norm, pheno)),        # methylclock
-  # tar_target(fractions, deconvolve(beta_norm)),                 # EpiDISH / EpiSCORE
-  # tar_target(dmr_adj, find_dmr(beta_norm, pheno, cfg$dmr, covariates = fractions)),
-  # tar_target(enrich, run_enrichment(dmr, dmr_adj, beta_norm))   # missMethyl
+  # stage 3: regions, robustness, clocks, deconvolution
+  tar_target(dmr, run_dmrcate(dmp, cfg$dmr, cfg$dmp)),
+  tar_target(dmr_summary, report_dmr(dmr)),
+  tar_target(blocks, find_blocks(beta_norm, pheno, cfg$blocks)),
+  tar_target(chip_covars, data.frame(chip = factor(sub("_.*$", "", colnames(beta_norm))),
+                                     row.names = colnames(beta_norm))),
+  tar_target(dmp_chip, fit_dmp(beta_norm, pheno, cfg$dmp, covars = chip_covars)),
+  tar_target(chip_check, compare_dmp(dmp, dmp_chip, cfg$dmp, "chip", "results/dmp/robustness_chip.csv")),
+  tar_target(clock_est, estimate_clocks(beta_norm, pheno)),
+  tar_target(clocks, summarise_clocks(clock_est)),
+  tar_target(fractions, deconvolve(beta_norm, pheno)),
+  tar_target(deconv_summary, summarise_deconv(fractions)),
+  tar_target(episcore_ref, download_episcore_ref(), format = "file"),
+  tar_target(fractions_es, deconvolve_episcore(beta_norm, episcore_ref)),
+  tar_target(deconv_compare, compare_deconv(fractions, fractions_es)),
+  tar_target(dmp_adj, fit_dmp(beta_norm, pheno, cfg$dmp, covars = fraction_covars(fractions))),
+  tar_target(adj_check, compare_dmp(dmp, dmp_adj, cfg$dmp, "Epi+Fib", "results/dmp/robustness_composition.csv")),
+  tar_target(dmr_adj, run_dmrcate(dmp_adj, cfg$dmr, cfg$dmp)),
+  tar_target(dmr_adj_summary, report_dmr(dmr_adj, prefix = "dmr_adj")),
+  tar_target(dmr_lost, lost_dmrs(dmr, dmr_adj, "results/dmr/dmr_lost_after_composition_adj.csv.gz")),
+  tar_target(celldmc, run_celldmc(beta_norm, pheno, fractions, cores = 2))
+
+  # TODO (stage 4): enrichment (missMethyl), replication (E-MTAB-4385, GSE90124), Quarto report
 )

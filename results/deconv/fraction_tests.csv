@@ -1,0 +1,7 @@
+"layer","cell","sun_mean_diff","sun_p_wilcox_paired","age_mean_diff_protected","age_p_wilcox"
+"dermis","Epi",0.0607,0.000105,-0.0447,0.0185
+"dermis","Fib",-0.0163,0.596,0.0199,0.063
+"dermis","IC",-0.0443,0.00199,0.0248,0.123
+"epidermis","Epi",-0.0177,0.0208,-0.0014,0.447
+"epidermis","Fib",0.0161,0.000977,-0.0028,0.303
+"epidermis","IC",0.0016,1,0.0042,0.315

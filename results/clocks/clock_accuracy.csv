@@ -1,0 +1,17 @@
+"clock","layer","r","mae"
+"Horvath","dermis",0.952,9
+"Horvath","epidermis",0.917,8.7
+"skinHorvath","dermis",0.985,4.6
+"skinHorvath","epidermis",0.975,4.7
+"Hannum","dermis",0.925,13.6
+"Hannum","epidermis",0.821,17.9
+"Levine","dermis",0.925,19.5
+"Levine","epidermis",0.919,8.8
+"BLUP","dermis",0.97,10.7
+"BLUP","epidermis",0.963,11.4
+"EN","dermis",0.973,8.6
+"EN","epidermis",0.945,10.1
+"DunedinPACE","dermis",0.54,NA
+"DunedinPACE","epidermis",-0.067,NA
+"epiTOC2","dermis",0.609,NA
+"epiTOC2","epidermis",0.717,NA

@@ -1,0 +1,11 @@
+"model","layer","contrast","n_main","n_alt","pct_retained","cor_logFC"
+"chip","epidermis","age_in_protected",17259,12240,67.8,0.942
+"chip","epidermis","sun_in_young",26162,17809,61.2,0.909
+"chip","epidermis","sun_in_old",69422,63048,87.7,0.966
+"chip","epidermis","interaction",25,33,60,0.96
+"chip","epidermis","oldexp_vs_youngprot",74771,61088,78.4,0.946
+"chip","dermis","age_in_protected",2802,621,22,0.928
+"chip","dermis","sun_in_young",13842,9769,65.9,0.94
+"chip","dermis","sun_in_old",7489,3589,47.1,0.918
+"chip","dermis","interaction",0,0,NA,0.854
+"chip","dermis","oldexp_vs_youngprot",18961,14776,74.9,0.969

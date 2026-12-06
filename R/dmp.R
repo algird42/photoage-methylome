@@ -11,7 +11,8 @@ dmp_contrasts <- c(
   oldexp_vs_youngprot  = "old_exposed - young_protected"
 )
 
-fit_dmp_layer <- function(beta, pheno, layer) {
+# covars: optional data.frame of extra covariates, rownames = sentrix IDs
+fit_dmp_layer <- function(beta, pheno, layer, covars = NULL) {
   p <- pheno[match(colnames(beta), pheno$sentrix), ]
   keep <- p$tissue == layer
   beta <- beta[, keep, drop = FALSE]
@@ -19,7 +20,13 @@ fit_dmp_layer <- function(beta, pheno, layer) {
   m <- beta_to_m(beta)
   group <- factor(paste(p$age_group, p$exposure, sep = "_"),
                   levels = c("young_protected", "young_exposed", "old_protected", "old_exposed"))
-  design <- stats::model.matrix(~ 0 + group + sex, data = p)
+  form <- ~ 0 + group + sex
+  if (!is.null(covars)) {
+    cv <- covars[p$sentrix, , drop = FALSE]
+    p <- cbind(p, cv)
+    form <- stats::update(form, stats::as.formula(paste("~ . +", paste(colnames(cv), collapse = " + "))))
+  }
+  design <- stats::model.matrix(form, data = p)
   colnames(design) <- sub("^group", "", colnames(design))
   donor <- ifelse(is.na(p$donor), p$gsm, p$donor)
   dc <- limma::duplicateCorrelation(m, design, block = donor)
@@ -42,8 +49,28 @@ fit_dmp_layer <- function(beta, pheno, layer) {
        n = table(group))
 }
 
-fit_dmp <- function(beta, pheno, cfg_dmp) {
-  lapply(c(epidermis = "epidermis", dermis = "dermis"), function(l) fit_dmp_layer(beta, pheno, l))
+fit_dmp <- function(beta, pheno, cfg_dmp, covars = NULL) {
+  lapply(c(epidermis = "epidermis", dermis = "dermis"),
+         function(l) fit_dmp_layer(beta, pheno, l, covars = covars))
+}
+
+# Compare a refit (extra covariates) with the main fit
+compare_dmp <- function(main, alt, cfg_dmp, label, out_file) {
+  rows <- list()
+  for (l in names(main)) for (cn in names(main[[l]]$tables)) {
+    a <- main[[l]]$tables[[cn]]; b <- alt[[l]]$tables[[cn]]
+    stopifnot(identical(a$probe, b$probe))
+    sa <- a$adj.P.Val < cfg_dmp$fdr & abs(a$delta_beta) > cfg_dmp$delta_beta
+    sb <- b$adj.P.Val < cfg_dmp$fdr & abs(b$delta_beta) > cfg_dmp$delta_beta
+    rows[[length(rows) + 1]] <- data.frame(
+      model = label, layer = l, contrast = cn, n_main = sum(sa), n_alt = sum(sb),
+      pct_retained = if (any(sa)) round(100 * mean(sb[sa]), 1) else NA,
+      cor_logFC = round(stats::cor(a$logFC_M, b$logFC_M), 3))
+  }
+  out <- do.call(rbind, rows)
+  dir.create(dirname(out_file), recursive = TRUE, showWarnings = FALSE)
+  utils::write.csv(out, out_file, row.names = FALSE)
+  out
 }
 
 # Summary, tables and volcano plots
