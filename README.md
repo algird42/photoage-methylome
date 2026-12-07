@@ -65,3 +65,11 @@ quarto render reports  # сайт в reports/_site; страницы замор�
 в `reports/figs`, поэтому в CI R не нужен. `.github/workflows/publish.yml` рендерит сайт и публикует
 его на GitHub Pages при каждом пуше в `main`, затрагивающем `reports/` или `results/`
 (или вручную: Actions → Publish report).
+
+## Лицензия / License
+Код и текст отчёта — [MIT](LICENSE). Данные GEO (GSE51954, GSE90124) и ArrayExpress (E-MTAB-4385)
+в репозитории не хранятся и остаются на условиях их источников; в `results/` — только производные
+сводные таблицы.
+
+Code and report text: MIT. Source data (GEO, ArrayExpress) are not redistributed and remain under
+their original terms.
