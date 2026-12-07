@@ -59,8 +59,9 @@ quarto render reports  # сайт в reports/_site; страницы замор�
     20 тыс. случайных проб.
 
 ## Отчёт и публикация
+Отчёт: https://algird42.github.io/photoage-methylome/
+
 `reports/` — Quarto-сайт (9 страниц). Результаты заморожены в `reports/_freeze`, рисунки скопированы
 в `reports/figs`, поэтому в CI R не нужен. `.github/workflows/publish.yml` рендерит сайт и публикует
-его на GitHub Pages; запускается вручную (Actions → Publish report). Pages для приватного
-репозитория требует платного плана — после открытия репозитория включить Settings → Pages →
-Source = GitHub Actions и триггер `push` в workflow.
+его на GitHub Pages при каждом пуше в `main`, затрагивающем `reports/` или `results/`
+(или вручную: Actions → Publish report).

@@ -3,16 +3,14 @@
 # (execute: freeze: auto) and committed together with reports/_freeze and
 # reports/figs.
 #
-# GitHub Pages on a private repository needs a paid plan. The workflow runs
-# only when started by hand until the repository is public; then switch on the
-# push trigger below and set Settings -> Pages -> Source = "GitHub Actions".
+# Runs on every push to main that touches the report or results, or by hand.
 name: Publish report
 
 on:
   workflow_dispatch:
-  # push:
-  #   branches: [main]
-  #   paths: ["reports/**", "results/**"]
+  push:
+    branches: [main]
+    paths: ["reports/**", "results/**", ".github/workflows/publish.yml"]
 
 permissions:
   contents: read
