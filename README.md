@@ -3,7 +3,7 @@
 Портфолио-проект: воспроизведение и расширение Vandiver et al. 2015 (GSE51954, Illumina 450K)
 + деконволюция клеточного состава (EpiDISH, EpiSCORE) + репликация (E-MTAB-4385, GSE90124).
 
-План проекта: https://claude.ai/artifact/MjCqAmRHVqMNAFuGYNg1Jd
+О проекте: https://algird42.github.io/photoage-methylome/about.html
 
 ## Как воспроизвести
 ```r
