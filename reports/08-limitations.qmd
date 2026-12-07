@@ -1,18 +1,17 @@
 ---
-title: "Ограничения"
+title: "Limitations"
 ---
 
-- **Солнце смешано с участком тела.** «Открытая» и «защищённая» кожа взяты с разных мест;
-  место биопсии в GEO не указано. Изменения в генах HOX/TBX1/MEIS1 в дерме — типичные
-  позиционные маркеры, поэтому эффект «солнца» частично отражает анатомию.
-- **Малая выборка.** 20 доноров, 9–10 образцов на группу; CellDMC и тесты взаимодействия
-  имеют низкую мощность.
-- **Нет IDAT для GSE51954.** Невозможны Noob/Funnorm, detection p-value, контрольные пробы;
-  нормализация только по beta (BMIQ).
-- **Клеточный состав.** Референсы EpiDISH/EpiSCORE не идеальны для кожи (EpiSCORE даёт
-  неправдоподобные 12–20% эндотелия в эпидермисе); примесь эпидермиса в дерме объясняет
-  большую часть «солнечных» изменений дермы.
-- **Репликация.** Только возраст; когорты — женщины европейского происхождения;
-  E-MTAB-4385 — открытая кожа предплечья, GSE90124 — цельная кожа (эпидермис + дерма).
-- **Чип.** Распределение групп по чипам неравномерно; возрастной эффект в дерме неустойчив
-  к поправке на чип.
+- **Sun is confounded with body site.** "Sun-exposed" and "sun-protected" skin come from different
+  sites; GEO does not record the biopsy site. Changes in HOX/TBX1/MEIS1 genes in dermis are typical
+  positional markers, so part of the "sun" effect reflects anatomy.
+- **Small sample.** 20 donors, 9–10 samples per group; CellDMC and interaction tests have low power.
+- **No IDATs for GSE51954.** No Noob/Funnorm, detection p-values or control probes;
+  normalisation is beta-based only (BMIQ).
+- **Cell composition.** EpiDISH/EpiSCORE references are imperfect for skin (EpiSCORE gives an
+  implausible 12–20% endothelium in epidermis); epidermal contamination of dermis explains most
+  of the "sun" changes in dermis.
+- **Replication.** Age only; the cohorts are women of European ancestry;
+  E-MTAB-4385 is sun-exposed forearm skin, GSE90124 is whole skin (epidermis + dermis).
+- **Chip.** Groups are unevenly spread across chips; the age effect in dermis is not robust to
+  chip adjustment.

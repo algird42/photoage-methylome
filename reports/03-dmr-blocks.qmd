@@ -1,30 +1,30 @@
 ---
-title: "DMR и крупные блоки"
+title: "DMRs and large blocks"
 ---
 
 ```{r}
 source("_common.R")
 ```
 
-## DMR (DMRcate)
+## DMRs (DMRcate)
 
-DMRcate (λ = 1000, C = 2) на статистиках limma из модели с донором как случайным эффектом.
+DMRcate (λ = 1000, C = 2) on limma statistics from the model with donor as a random effect.
 
 ```{r}
 tab(read_res("dmr", "dmr_summary.csv"))
 ```
 
-После поправки на клеточный состав:
+After adjusting for cell composition:
 
 ```{r}
 tab(read_res("dmr", "dmr_adj_summary.csv"))
-tab(read_res("dmr", "dmr_lost_after_composition_adj_retained.csv"), caption = "% DMR, сохранившихся после поправки")
+tab(read_res("dmr", "dmr_lost_after_composition_adj_retained.csv"), caption = "% of DMRs retained after adjustment")
 ```
 
-## Блоки (minfi blockFinder)
+## Blocks (minfi blockFinder)
 
-Пожилая открытая кожа против молодой защищённой, `cpgCollapse` + `blockFinder`, 100 бутстрэп-перестановок.
-Vandiver et al. нашли 224 гипометилированных блока (~99 Мб) в эпидермисе и почти ничего в дерме.
+Old sun-exposed vs young sun-protected skin, `cpgCollapse` + `blockFinder`, 100 bootstrap permutations.
+Vandiver et al. found 224 hypomethylated blocks (~99 Mb) in epidermis and almost none in dermis.
 
 ```{r}
 tab(read_res("blocks", "blocks_summary.csv"))

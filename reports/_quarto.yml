@@ -1,6 +1,13 @@
+# Two languages from one project: English pages in reports/, Russian in reports/ru/.
+# Render both:  quarto render --profile en && quarto render --profile ru
 project:
   type: website
   output-dir: _site
+
+lang: en
+
+profile:
+  default: en
 
 execute:
   freeze: auto
@@ -8,34 +15,10 @@ execute:
   warning: false
   message: false
 
-lang: ru
-
 website:
   title: "photoage-methylome"
-  description: "Метилирование ДНК при старении и фотостарении кожи"
   repo-url: https://github.com/algird42/photoage-methylome
-  navbar:
-    left:
-      - href: index.qmd
-        text: Обзор
-      - href: 01-qc.qmd
-        text: QC
-      - href: 02-dmp.qmd
-        text: DMP
-      - href: 03-dmr-blocks.qmd
-        text: DMR и блоки
-      - href: 04-clocks.qmd
-        text: Часы
-      - href: 05-deconvolution.qmd
-        text: Клеточный состав
-      - href: 06-enrichment.qmd
-        text: Обогащение
-      - href: 07-replication.qmd
-        text: Репликация
-      - href: 08-limitations.qmd
-        text: Ограничения
-      - href: about.qmd
-        text: О проекте
+  site-url: https://algird42.github.io/photoage-methylome/
 
 format:
   html:

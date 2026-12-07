@@ -1,0 +1,27 @@
+---
+title: "Клеточный состав"
+---
+
+```{r}
+source("../_common.R")
+```
+
+**EpiDISH** (RPC, референс `centEpiFibIC.m`; иерархический hEpiDISH с подтипами иммунных клеток)
+и **EpiSCORE** (skin-референс: 7 типов клеток, 151 промотор; взят из коммита `2e8cf607`
+репозитория aet21/EpiSCORE, функции переписаны для R 4.6).
+
+```{r}
+tab(read_res("deconv", "fraction_means.csv"), caption = "EpiDISH: средние доли")
+fig("deconv", "fractions.png")
+tab(read_res("deconv", "fraction_tests.csv"), caption = "Солнце (парно по донору) и возраст (защищённая кожа)")
+tab(read_res("deconv", "episcore_fraction_means.csv"), caption = "EpiSCORE: средние доли")
+tab(read_res("deconv", "epidish_vs_episcore.csv"), caption = "Согласие EpiDISH и EpiSCORE")
+```
+
+## CellDMC
+
+Клеточно-специфичные DMC в эпидермисе (пожилые открытые vs молодые защищённые, n = 19):
+
+```{r}
+tab(read_res("deconv", "celldmc_epidermis_oldexp_vs_youngprot.csv"))
+```

@@ -1,30 +1,30 @@
 ---
-title: "Эпигенетические часы"
+title: "Epigenetic clocks"
 ---
 
 ```{r}
 source("_common.R")
 ```
 
-Часы из methylclock (Bioconductor 3.24). Возраст для доноров «>90» взят как 90.
+Clocks from methylclock (Bioconductor 3.24). Age of donors recorded as ">90" is set to 90.
 
 ```{r}
-tab(read_res("clocks", "clock_cpg_coverage.csv"), caption = "Доступность CpG часов после фильтрации")
-tab(read_res("clocks", "clock_accuracy.csv"), caption = "Корреляция с возрастом и медианная абсолютная ошибка (лет)")
+tab(read_res("clocks", "clock_cpg_coverage.csv"), caption = "Clock CpGs available after filtering")
+tab(read_res("clocks", "clock_accuracy.csv"), caption = "Correlation with age and median absolute error (years)")
 ```
 
 ```{r}
 fig("clocks", "clocks_vs_age.png")
 ```
 
-## Открытая vs защищённая кожа
+## Sun-exposed vs sun-protected skin
 
-Ускорение = остаток регрессии часов на возраст внутри слоя; парный t-тест по донорам.
+Acceleration = residual of the clock regressed on age within a layer; paired t-test across donors.
 
 ```{r}
 tab(read_res("clocks", "clock_sun_acceleration_paired.csv"))
 ```
 
-Направление эффекта различается между часами (Hannum и Horvath «моложе» на открытой коже,
-Skin&Blood у молодых «старше»), поэтому однозначного «солнце ускоряет часы» нет:
-эффект смешан с клеточным составом и анатомическим участком.
+The direction differs between clocks (Hannum and Horvath read "younger" in sun-exposed skin,
+Skin&Blood reads "older" in young donors), so there is no clear "sun speeds up the clock":
+the effect is confounded with cell composition and body site.

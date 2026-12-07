@@ -1,67 +1,67 @@
 ---
-title: "О проекте"
+title: "About"
 ---
 
-## Вопрос и мотивация
+## Question and motivation
 
-Кожа стареет двумя путями: хронологически и под действием ультрафиолета (фотостарение).
-Vandiver et al. (2015) показали, что в открытом солнцу эпидермисе возникают обширные блоки
-гипометилирования ДНК. Проект воспроизводит эту работу на открытых данных и проверяет три вещи:
+Skin ages in two ways: chronologically and through ultraviolet exposure (photoaging).
+Vandiver et al. (2015) showed that sun-exposed epidermis carries large blocks of DNA
+hypomethylation. This project reproduces that study from public data and asks three questions:
 
-1. воспроизводятся ли DMP, DMR и блоки при независимой обработке;
-2. какая часть изменений объясняется сменой клеточного состава, а какая — изменениями внутри клеток;
-3. повторяются ли возрастные изменения в независимых когортах.
+1. do the DMPs, DMRs and blocks reproduce with independent processing;
+2. how much of the change is a shift in cell composition and how much happens inside cells;
+3. do the age effects hold up in independent cohorts.
 
-## Данные
+## Data
 
-| Набор | Роль | Образцы | Ткань |
+| Dataset | Role | Samples | Tissue |
 |---|---|---|---|
-| [GSE51954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51954) | открытие | 78 (20 доноров) | эпидермис и дерма, открытая и защищённая кожа |
-| [E-MTAB-4385](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-4385) | репликация | 108 (107 после QC) | эпидермис предплечья, женщины 18–78 лет |
-| [GSE90124](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90124) | репликация | 322 | кожа околопупочной области, женщины-близнецы (TwinsUK) |
+| [GSE51954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51954) | discovery | 78 (20 donors) | epidermis and dermis, sun-exposed and sun-protected skin |
+| [E-MTAB-4385](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-4385) | replication | 108 (107 after QC) | forearm epidermis, women aged 18–78 |
+| [GSE90124](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90124) | replication | 322 | periumbilical skin, female twins (TwinsUK) |
 
-Все наборы — Illumina HumanMethylation450.
+All datasets are Illumina HumanMethylation450.
 
 - Vandiver AR et al. Age and sun exposure-related widespread genomic blocks of hypomethylation in
   nonmalignant skin. *Genome Biology* 2015; 16:80.
 - Bormann F et al. Reduced DNA methylation patterning and transcriptional connectivity define human
   skin aging. *Aging Cell* 2016; 15:563–571.
-- GSE90124 — данные TwinsUK; публикация указана на странице GEO.
+- GSE90124 is TwinsUK data; the publication is listed on its GEO page.
 
-## Пайплайн
+## Pipeline
 
-QC и восстановление доноров по SNP-пробам → фильтрация проб (кросс-гибридизация, SNP, X/Y) →
-BMIQ → DMP (limma, донор как случайный эффект) → DMR (DMRcate) и блоки (minfi `blockFinder`) →
-эпигенетические часы (methylclock) → деконволюция (EpiDISH, EpiSCORE), модели с поправкой на состав,
-CellDMC → обогащение GO/KEGG (missMethyl) → репликация возрастных эффектов в двух когортах.
+QC and donor reconstruction from SNP probes → probe filtering (cross-hybridising, SNP, X/Y) →
+BMIQ → DMPs (limma, donor as a random effect) → DMRs (DMRcate) and blocks (minfi `blockFinder`) →
+epigenetic clocks (methylclock) → deconvolution (EpiDISH, EpiSCORE), composition-adjusted models,
+CellDMC → GO/KEGG enrichment (missMethyl) → replication of age effects in two cohorts.
 
-Работа шла в четыре этапа:
+The work went in four stages:
 
-1. загрузка, фенотипы, QC;
-2. доноры, фильтрация, нормализация, DMP;
-3. DMR и блоки, устойчивость к чипу, часы, клеточный состав;
-4. обогащение, репликация, этот отчёт.
+1. download, phenotypes, QC;
+2. donors, filtering, normalisation, DMPs;
+3. DMRs and blocks, chip robustness, clocks, cell composition;
+4. enrichment, replication, this report.
 
-## Инструменты
+## Tools
 
-R 4.6.2, Bioconductor 3.24; пайплайн — [targets](https://docs.ropensci.org/targets/), версии
-пакетов — renv (`renv.lock`); отчёт — Quarto, публикуется GitHub Actions на GitHub Pages.
-Всё считалось на ноутбуке с 15 ГБ памяти: большие когорты обрабатываются кусками (см. README).
+R 4.6.2, Bioconductor 3.24; pipeline: [targets](https://docs.ropensci.org/targets/); package
+versions: renv (`renv.lock`); report: Quarto, published to GitHub Pages by GitHub Actions.
+Everything ran on a laptop with 15 GB of RAM: large cohorts are processed in chunks (see README).
 
-## Ограничения
+## Limitations
 
-Главные: эффект солнца смешан с участком тела, в открытии всего 20 доноров, для GSE51954 нет
-IDAT, референсы клеточного состава для кожи неточны. Подробнее — на странице
-[Ограничения](08-limitations.qmd).
+The main ones: the sun effect is confounded with body site, the discovery set has only 20 donors,
+GSE51954 has no IDATs, and cell-composition references for skin are imprecise. See
+[Limitations](08-limitations.qmd).
 
-## Как воспроизвести
+## How to reproduce
 
 ```r
 renv::restore()
 targets::tar_make()
 ```
 ```bash
-quarto render reports
+quarto render reports --profile en && quarto render reports --profile ru
 ```
 
-Код и инструкции по загрузке данных: <https://github.com/algird42/photoage-methylome>.
+Code and data download instructions: <https://github.com/algird42/photoage-methylome>.

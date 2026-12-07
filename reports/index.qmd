@@ -1,6 +1,6 @@
 ---
-title: "Метилирование ДНК при старении и фотостарении кожи"
-subtitle: "Воспроизведение и расширение Vandiver et al. 2015 (GSE51954)"
+title: "DNA methylation in skin aging and photoaging"
+subtitle: "A reproduction and extension of Vandiver et al. 2015 (GSE51954)"
 ---
 
 ```{r}
@@ -12,61 +12,64 @@ adj <- read_res("dmp", "robustness_composition.csv")
 g <- function(d, l, c, col) d[d$layer == l & d$contrast == c, col]
 ```
 
-## Вопрос
+## Question
 
-Как меняется метилирование ДНК кожи с возрастом и под действием солнца? Что из этого
-объясняется сменой клеточного состава, а что — изменениями внутри клеток? Воспроизводятся ли
-возрастные изменения в независимых когортах?
+How does DNA methylation in skin change with age and with sun exposure? How much of it is a shift
+in cell composition and how much happens inside cells? Do the age-related changes hold up in
+independent cohorts?
 
-## Данные
+## Data
 
-- **GSE51954** (Vandiver et al. 2015): Illumina 450K, 78 образцов — эпидермис и дерма
-  с открытых и защищённых от солнца участков, 20 доноров, молодые (20–34) и пожилые (65–>90).
-  Доступна только ненормализованная beta-матрица (без IDAT).
-- **E-MTAB-4385** (Bormann et al. 2016): 108 образцов эпидермиса с внешней стороны предплечья,
-  женщины 18–78 лет, IDAT.
-- **GSE90124** (TwinsUK): 322 образца кожи с околопупочной области (защищённой от солнца),
-  женщины-близнецы.
+- **GSE51954** (Vandiver et al. 2015): Illumina 450K, 78 samples of epidermis and dermis from
+  sun-exposed and sun-protected sites, 20 donors, young (20–34) and old (65–>90).
+  Only the non-normalised beta matrix is available (no IDATs).
+- **E-MTAB-4385** (Bormann et al. 2016): 108 epidermis samples from the outer forearm,
+  women aged 18–78, IDATs.
+- **GSE90124** (TwinsUK): 322 skin samples from the periumbilical (sun-protected) area,
+  female twins.
 
-## Главные результаты
+## Main results
 
 ```{r}
 #| results: asis
 if (!is.null(dmp) && !is.null(blk)) {
-  cat(sprintf("- **Гипометилирование эпидермиса при фотостарении.** Пожилой открытый эпидермис против молодого защищённого: %s DMP, %s%% — гипометилирование; %s гипометилированных блоков общей длиной ~%s Мб (FWER < 0,05).\n",
+  cat(sprintf("- **Epidermal hypomethylation in photoaging.** Old sun-exposed vs young sun-protected epidermis: %s DMPs, %s%% hypomethylated; %s hypomethylated blocks covering ~%s Mb (FWER < 0.05).\n",
               fmt(g(dmp, "epidermis", "oldexp_vs_youngprot", "n_dmp")),
               g(dmp, "epidermis", "oldexp_vs_youngprot", "pct_hypo"),
               blk$n_hypo[blk$layer == "epidermis"], round(blk$mb_hypo[blk$layer == "epidermis"])))
-  cat(sprintf("- **Дерма почти без блоков:** число блоков — %s, суммарно %s Мб.\n",
+  cat(sprintf("- **Dermis has almost no blocks:** %s blocks, %s Mb in total.\n",
               blk$n_fwer05[blk$layer == "dermis"], blk$mb_total[blk$layer == "dermis"]))
 }
 if (!is.null(adj)) {
-  cat(sprintf("- **Клеточный состав.** После поправки на доли эпителия и фибробластов сохраняется %s%% эпидермальных DMP по возрасту, но только %s%% «солнечных» DMP молодой дермы.\n",
+  cat(sprintf("- **Cell composition.** After adjusting for epithelial and fibroblast fractions, %s%% of epidermal age DMPs remain, but only %s%% of the sun DMPs in young dermis.\n",
               g(adj, "epidermis", "age_in_protected", "pct_retained"),
               g(adj, "dermis", "sun_in_young", "pct_retained")))
 }
 if (!is.null(ck)) {
   s <- ck[ck$clock == "skinHorvath", ]
-  cat(sprintf("- **Эпигенетические часы.** Лучшие — Skin&Blood: r = %s (дерма) и %s (эпидермис), медианная ошибка — около %s лет.\n",
+  cat(sprintf("- **Epigenetic clocks.** Skin&Blood is the best: r = %s (dermis) and %s (epidermis), median error about %s years.\n",
               s$r[s$layer == "dermis"], s$r[s$layer == "epidermis"], round(mean(s$mae))))
 }
 rep <- read_res("replication", "replication_forward_dmp.csv")
 if (!is.null(rep)) {
   r <- rep[rep$direction == "all" & grepl("protected", rep$discovery), ]
-  cat(sprintf("- **Репликация возрастных DMP эпидермиса:** то же направление в %s%% (E-MTAB-4385) и %s%% (GSE90124) проб.\n",
+  cat(sprintf("- **Replication of epidermal age DMPs:** same direction in %s%% (E-MTAB-4385) and %s%% (GSE90124) of probes.\n",
               r$pct_same_dir[r$replication == "emtab4385"], r$pct_same_dir[r$replication == "gse90124"]))
+  cat("- **Age-related hypomethylation of sun-exposed skin is mostly a sun signature:** it replicates in sun-exposed forearm epidermis but barely in sun-protected abdominal skin (see Replication).\n")
 }
 ```
 
 ```{r}
-#| fig-cap: "Вулкано-графики DMP в эпидермисе (FDR < 0,05, |Δβ| > 0,05; синие — гипо-, оранжевые — гиперметилирование)."
+#| fig-cap: "Volcano plots of epidermal DMPs (FDR < 0.05, |Δβ| > 0.05; blue: hypo-, orange: hypermethylated)."
 fig("dmp", "volcano_epidermis.png")
 ```
 
-## Как воспроизвести
+## How to reproduce
 
 ```r
 renv::restore()
 targets::tar_make()
-quarto::quarto_render("reports")
+```
+```bash
+quarto render reports --profile en && quarto render reports --profile ru
 ```

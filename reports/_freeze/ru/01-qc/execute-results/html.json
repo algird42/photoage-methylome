@@ -1,0 +1,15 @@
+{
+  "hash": "9cf8855ee567b9fe92777c8a2b7d3027",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Контроль качества и нормализация\"\n---\n\n\n::: {.cell}\n\n:::\n\n\n## Образцы и доноры\n\nGEO не содержит ID донора. Доноры восстановлены по пробам с частыми SNP в CpG/SBE\n(генотип-подобные значения 0 / 0,5 / 1): образцы одного донора коррелируют ≥ 0,92, разных — ≤ 0,60.\nДерма и эпидермис взяты у одних и тех же 20 человек.\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n\n| n_probes| n_donors| min_within| max_between|\n|--------:|--------:|----------:|-----------:|\n|     1284|       20|  0.9230377|   0.6044336|\n\n\n:::\n:::\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Корреляция образцов по SNP-пробам.](../figs/qc_donor_genotype_correlation.png){width=1000}\n:::\n:::\n\n\n## Пол и распределения\n\nПол по медиане X-проб совпал с заявленным у всех 78 образцов.\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](../figs/qc_beta_density.png){width=800}\n:::\n:::\n\n\n## Фильтрация проб\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n\n|step                        | removed| remaining|\n|:---------------------------|-------:|---------:|\n|start                       |       0|    485512|\n|non-CpG (ch/rs) probes      |    3091|    482421|\n|chrX/chrY                   |   11551|    470870|\n|cross-reactive (Chen 2013)  |   28298|    442572|\n|SNP at CpG/SBE (MAF > 0.01) |   14686|    427886|\n|any NA                      |     896|    426990|\n\n\n:::\n:::\n\n\n## BMIQ\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Распределения проб типа I и II до и после BMIQ.](../figs/qc_bmiq_type_density.png){width=1000}\n:::\n:::\n\n\n## PCA\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](../figs/qc_pca.png){width=1200}\n:::\n\n::: {.cell-output-display}\n\n\nTable: R² компонент с переменными\n\n|pc  | tissue| exposure| age_group|  sex| chip| donor| var_explained_pct|\n|:---|------:|--------:|---------:|----:|----:|-----:|-----------------:|\n|PC1 |   0.98|     0.00|      0.00| 0.00| 0.02|  0.01|              79.8|\n|PC2 |   0.00|     0.44|      0.00| 0.01| 0.17|  0.23|               2.4|\n|PC3 |   0.00|     0.01|      0.35| 0.01| 0.16|  0.50|               1.6|\n|PC4 |   0.00|     0.12|      0.09| 0.01| 0.12|  0.44|               0.9|\n|PC5 |   0.00|     0.03|      0.08| 0.00| 0.18|  0.37|               0.9|\n|PC6 |   0.00|     0.08|      0.05| 0.10| 0.09|  0.29|               0.6|\n\n\n:::\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

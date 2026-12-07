@@ -1,7 +1,7 @@
-# Render the Quarto site from frozen results (reports/_freeze) and publish it
-# to GitHub Pages. No R is needed in CI: every page is pre-computed locally
-# (execute: freeze: auto) and committed together with reports/_freeze and
-# reports/figs.
+# Render the bilingual Quarto site (English at the root, Russian under /ru/)
+# from frozen results (reports/_freeze) and publish it to GitHub Pages. No R is
+# needed in CI: every page is pre-computed locally (execute: freeze: auto) and
+# committed together with reports/_freeze and reports/figs.
 #
 # Runs on every push to main that touches the report or results, or by hand.
 name: Publish report
@@ -27,8 +27,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
-      - name: Render from freeze
-        run: quarto render reports
+      - name: Render from freeze (en + ru)
+        run: reports/render.sh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: reports/_site

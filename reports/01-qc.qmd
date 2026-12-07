@@ -1,35 +1,35 @@
 ---
-title: "Контроль качества и нормализация"
+title: "Quality control and normalisation"
 ---
 
 ```{r}
 source("_common.R")
 ```
 
-## Образцы и доноры
+## Samples and donors
 
-GEO не содержит ID донора. Доноры восстановлены по пробам с частыми SNP в CpG/SBE
-(генотип-подобные значения 0 / 0,5 / 1): образцы одного донора коррелируют ≥ 0,92, разных — ≤ 0,60.
-Дерма и эпидермис взяты у одних и тех же 20 человек.
+GEO gives no donor ID. Donors were reconstructed from probes with common SNPs at the CpG or SBE
+site (genotype-like values 0 / 0.5 / 1): samples from one donor correlate ≥ 0.92, from different
+donors ≤ 0.60. Dermis and epidermis come from the same 20 people.
 
 ```{r}
 tab(read_res("qc", "donor_genotype_check.csv"))
 ```
 
 ```{r}
-#| fig-cap: "Корреляция образцов по SNP-пробам."
+#| fig-cap: "Sample correlation on SNP probes."
 fig("qc", "donor_genotype_correlation.png")
 ```
 
-## Пол и распределения
+## Sex and distributions
 
-Пол по медиане X-проб совпал с заявленным у всех 78 образцов.
+Sex predicted from the median of X-chromosome probes matched the reported sex in all 78 samples.
 
 ```{r}
 fig("qc", "beta_density.png")
 ```
 
-## Фильтрация проб
+## Probe filtering
 
 ```{r}
 tab(read_res("qc", "probe_filtering.csv"))
@@ -38,7 +38,7 @@ tab(read_res("qc", "probe_filtering.csv"))
 ## BMIQ
 
 ```{r}
-#| fig-cap: "Распределения проб типа I и II до и после BMIQ."
+#| fig-cap: "Type I and type II probe distributions before and after BMIQ."
 fig("qc", "bmiq_type_density.png")
 ```
 
@@ -52,6 +52,6 @@ if (!is.null(p)) {
   w <- reshape(p[, c("pc", "variable", "r2")], idvar = "pc", timevar = "variable", direction = "wide")
   names(w) <- sub("^r2\\.", "", names(w))
   w$var_explained_pct <- round(100 * p$var_explained[match(w$pc, p$pc)], 1)
-  tab(cbind(w[1], round(w[-1], 2)), caption = "R² компонент с переменными")
+  tab(cbind(w[1], round(w[-1], 2)), caption = "R² of principal components with sample variables")
 }
 ```

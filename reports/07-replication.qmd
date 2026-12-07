@@ -1,56 +1,58 @@
 ---
-title: "Репликация возрастных изменений"
+title: "Replication of age effects"
 ---
 
 ```{r}
 source("_common.R")
 ```
 
-Прямой когорты для репликации эффекта солнца нет: в обеих когортах один участок кожи.
-Поэтому реплицируются **возрастные** изменения:
+No cohort allows a direct replication of the sun effect: each has a single skin site.
+So the **age** effects are replicated:
 
-- **E-MTAB-4385**: эпидермис внешней стороны предплечья (открытая кожа), 108 образцов от женщин 18–78 лет (107 после QC: один IDAT в архиве EBI обрезан); minfi → Noob → те же фильтры → BMIQ; `M ~ возраст + партия`.
-- **GSE90124**: кожа околопупочной области (защищённая), 322 женщины-близнеца; те же фильтры → BMIQ; `M ~ возраст + чип`, пара близнецов — случайный эффект.
+- **E-MTAB-4385**: outer-forearm epidermis (sun-exposed), 108 samples from women aged 18–78 (107 after QC: one IDAT in the EBI archive is truncated); minfi → Noob → same filters → BMIQ; `M ~ age + batch`.
+- **GSE90124**: periumbilical skin (sun-protected), 322 female twins; same filters → BMIQ; `M ~ age + chip`, twin pair as a random effect.
 
 ```{r}
-tab(read_res("replication", "age_dmp_summary.csv"), caption = "Возрастные DMP в когортах (возраст непрерывный, эффект на 10 лет)")
+tab(read_res("replication", "age_dmp_summary.csv"), caption = "Age DMPs in the cohorts (continuous age, effect per 10 years)")
 ```
 
-## Прямая репликация: DMP GSE51954 → когорты
+## Forward replication: GSE51954 DMPs → cohorts
 
 ```{r}
 tab(read_res("replication", "replication_forward_dmp.csv"))
 ```
 
-Главное:
+Key points:
 
-- Возрастные DMP защищённого эпидермиса GSE51954 воспроизводятся в обеих когортах:
-  то же направление в 97% (E-MTAB-4385) и 92% (GSE90124) проб.
-- Возрастные DMP **открытого** эпидермиса GSE51954 почти полностью (99,6%) воспроизводятся в открытом
-  эпидермисе предплечья (E-MTAB-4385), а в защищённой коже TwinsUK — хуже (71%), и всё расхождение
-  приходится на **гипометилированные** пробы: 57,6% того же направления (почти случайно) против 86,9% у
-  гиперметилированных. То есть возрастное гипометилирование открытой кожи — в основном след солнца,
-  а не хронологического старения. Это согласуется с блоками гипометилирования в открытом эпидермисе (стр. «DMR и блоки»).
-- В GSE90124 эффекты слабее (10 297 DMP против 128 261): цельная кожа (эпидермис + дерма), узкий разброс
-  клеточного состава не учтён, другой участок тела.
+- Age DMPs from sun-protected GSE51954 epidermis replicate in both cohorts:
+  same direction in 97% (E-MTAB-4385) and 92% (GSE90124) of probes.
+- Age DMPs from **sun-exposed** GSE51954 epidermis replicate almost completely (99.6%) in sun-exposed
+  forearm epidermis (E-MTAB-4385) but worse (71%) in sun-protected TwinsUK skin, and the whole gap
+  comes from **hypomethylated** probes: 57.6% same direction (close to chance) versus 86.9% for
+  hypermethylated ones. Age-related hypomethylation of sun-exposed skin is therefore mostly a sun
+  signature rather than chronological aging. This agrees with the hypomethylated blocks in sun-exposed
+  epidermis (see "DMR & blocks").
+- Effects in GSE90124 are weaker (10,297 DMPs vs 128,261): whole skin (epidermis + dermis),
+  cell composition not adjusted, a different body site.
 
-## Обратная: топ-1000 возрастных DMP когорт → GSE51954
+## Reverse: top 1,000 cohort age DMPs → GSE51954
 
 ```{r}
 tab(read_res("replication", "replication_reverse_top1000.csv"))
 ```
 
-## DMR
+## DMRs
 
 ```{r}
 tab(read_res("replication", "replication_dmr.csv"))
 ```
 
-## Часы в когортах
+## Clocks in the cohorts
 
-Skin&Blood (skinHorvath) точнее остальных часов и здесь. В GSE90124 корреляции ниже (r = 0,85):
-возраст в когорте 39–83 года, половина образцов — 53–66 лет. MAE Skin&Blood в E-MTAB-4385 (8,9 года) больше,
-чем у Horvath, при более высокой корреляции — это систематический сдвиг оценки, а не шум.
+Skin&Blood (skinHorvath) is again the most accurate clock. Correlations are lower in GSE90124
+(r = 0.85): ages span 39–83, with half of the samples aged 53–66. In E-MTAB-4385 the MAE of
+Skin&Blood (8.9 years) is larger than Horvath's despite a higher correlation: a systematic offset,
+not noise.
 
 ```{r}
 tab(read_res("replication", "clock_accuracy_replication.csv"))

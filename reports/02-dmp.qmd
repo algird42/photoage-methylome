@@ -1,13 +1,13 @@
 ---
-title: "Дифференциально метилированные позиции"
+title: "Differentially methylated positions"
 ---
 
 ```{r}
 source("_common.R")
 ```
 
-Модель (limma, M-значения, отдельно для эпидермиса и дермы): `~ 0 + группа (возраст × солнце) + пол`,
-донор — случайный эффект (`duplicateCorrelation`). Порог: FDR < 0,05 и |Δβ| > 0,05.
+Model (limma on M-values, epidermis and dermis separately): `~ 0 + group (age × sun) + sex`,
+donor as a random effect (`duplicateCorrelation`). Threshold: FDR < 0.05 and |Δβ| > 0.05.
 
 ```{r}
 tab(read_res("dmp", "dmp_summary.csv"))
@@ -18,9 +18,9 @@ fig("dmp", "volcano_epidermis.png")
 fig("dmp", "volcano_dermis.png")
 ```
 
-## Устойчивость
+## Robustness
 
-Поправка на чип (слайд) и на клеточный состав (доли Epi и Fib по EpiDISH):
+Adjustment for chip (slide) and for cell composition (Epi and Fib fractions from EpiDISH):
 
 ```{r}
 tab(rbind(read_res("dmp", "robustness_chip.csv"), read_res("dmp", "robustness_composition.csv")))
