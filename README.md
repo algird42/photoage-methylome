@@ -2,6 +2,9 @@
 
 Report: <https://algird42.github.io/photoage-methylome/>
 
+[![Publish report](https://github.com/algird42/photoage-methylome/actions/workflows/publish.yml/badge.svg)](https://github.com/algird42/photoage-methylome/actions/workflows/publish.yml)
+[![Tests](https://github.com/algird42/photoage-methylome/actions/workflows/tests.yml/badge.svg)](https://github.com/algird42/photoage-methylome/actions/workflows/tests.yml)
+
 DNA methylation in skin aging and photoaging. A portfolio project: a reproduction and extension of
 Vandiver et al. 2015 (GSE51954, Illumina 450K) with cell-composition deconvolution (EpiDISH,
 EpiSCORE) and replication in two independent cohorts (E-MTAB-4385, GSE90124).
@@ -12,12 +15,25 @@ direction in 92–97% of probes). The age-related hypomethylation of sun-exposed
 sun-exposed forearm epidermis but barely in sun-protected abdominal skin, so it is mostly a sun
 signature rather than chronological aging.
 
+## Status
+
+The report and the analysis are checked separately: CI publishes the report from frozen results
+and does not rerun the analysis.
+
+- **Report build:** verified 2026-12-09. Quarto renders all 10 pages from frozen results
+  (`reports/_freeze`); the publish workflow rebuilds and deploys the site on each push.
+- **Analysis recomputation:** the analysis targets were last computed on 2026-12-05 – 2026-12-06
+  (`targets::tar_make()`, R 4.6.2 / Bioconductor 3.24); on 2026-12-09 `tar_make()` reported all
+  54 targets up to date after re-checking the raw data.
+
 ## How to reproduce
 ```r
 renv::restore()
 targets::tar_make()   # GSE51954 is downloaded by the pipeline; for the cohorts see below
 ```
 ```bash
+Rscript -e 'source("R/download.R"); verify_raw_data()'   # MD5 of all raw files, see below
+Rscript tests/testthat.R                                   # unit tests (no network, no data)
 quarto render reports # site in reports/_site (pages are frozen in reports/_freeze)
 ```
 
@@ -64,6 +80,14 @@ quarto render reports # site in reports/_site (pages are frozen in reports/_free
     (1.1 GB) and the series-matrix header in `data/raw/GSE90124/`. BMIQ runs in chunks of 40 samples,
     limma in chunks of 50k probes (otherwise > 8 GB); the within-pair twin correlation is estimated
     on 20k random probes.
+
+### Raw data integrity
+Downloads go to `<file>.part` and are renamed only after a check: non-empty, size equal to the
+server's Content-Length when known, the full gzip stream readable (`gzip -t`), and the MD5 from
+`config/checksums.md5` when listed. An existing file is re-checked before reuse; one that fails is
+deleted and downloaded again. `config/checksums.md5` (md5sum format, also usable as
+`md5sum -c config/checksums.md5`) covers the GSE51954 and GSE90124 matrices, the E-MTAB-4385 SDRF
+and its 215 complete IDATs. Tests are in `tests/testthat/` and run in CI.
 
 ## Report and publishing
 `reports/` is a Quarto site (10 pages). Results are frozen in `reports/_freeze` and figures are copied to
