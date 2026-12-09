@@ -1,13 +1,8 @@
-# Two languages from one project: English pages in reports/, Russian in reports/ru/.
-# Render both:  quarto render --profile en && quarto render --profile ru
 project:
   type: website
   output-dir: _site
 
 lang: en
-
-profile:
-  default: en
 
 execute:
   freeze: auto
@@ -17,8 +12,21 @@ execute:
 
 website:
   title: "photoage-methylome"
+  description: "DNA methylation in skin aging and photoaging"
   repo-url: https://github.com/algird42/photoage-methylome
   site-url: https://algird42.github.io/photoage-methylome/
+  navbar:
+    left:
+      - {href: index.qmd, text: Overview}
+      - {href: 01-qc.qmd, text: QC}
+      - {href: 02-dmp.qmd, text: DMP}
+      - {href: 03-dmr-blocks.qmd, text: DMR & blocks}
+      - {href: 04-clocks.qmd, text: Clocks}
+      - {href: 05-deconvolution.qmd, text: Cell composition}
+      - {href: 06-enrichment.qmd, text: Enrichment}
+      - {href: 07-replication.qmd, text: Replication}
+      - {href: 08-limitations.qmd, text: Limitations}
+      - {href: about.qmd, text: About}
 
 format:
   html:

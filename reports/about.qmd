@@ -61,7 +61,7 @@ renv::restore()
 targets::tar_make()
 ```
 ```bash
-quarto render reports --profile en && quarto render reports --profile ru
+quarto render reports
 ```
 
 Code and data download instructions: <https://github.com/algird42/photoage-methylome>.
